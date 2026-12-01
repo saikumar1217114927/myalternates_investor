@@ -25,6 +25,8 @@
 .invv-wm b{font-size:clamp(34px,8vw,64px);letter-spacing:2px;white-space:nowrap}.invv-wm span{font-size:clamp(11px,2.2vw,17px);font-weight:700}
 .invv-wm.es{color:#D3EBD9}
 @media (max-width:560px){.invv-in{padding:24px 18px 18px}.invv-paper{font-size:11.5px}.invv-t th,.invv-t td{padding:7px 6px}.invv-bank{grid-template-columns:1fr}.invv-bank b{margin-bottom:4px}}
+.perf-note{text-align:center;color:#DC2626 !important}.perf-note b{font-weight:700}
+[data-theme="dark"] .perf-note{color:#F87171 !important}
 </style></head><body>
 <title>MyAlternates Web</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -432,7 +434,8 @@ tr.click:hover td{background:var(--gold-soft)}
 .pfh-pill span{font-weight:400;color:#A7F3C0}
 .pfh-main:not(:has(.capring-row)){justify-content:center;gap:18px}
 .pfh-main:has(.pfh-stats){justify-content:flex-start}
-.pfh-vgrp{display:flex;flex-direction:column;gap:22px}
+.pfh-vgrp{display:flex;flex-direction:column;gap:22px}.pfh-vrow{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}.pfh-count{display:flex;flex-direction:column;align-items:flex-end;gap:4px;text-align:right;padding:16px 20px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);min-width:150px}.pfh-count .l{font-size:11.5px;font-weight:500;letter-spacing:.4px;text-transform:uppercase;color:#9CA3AF}.pfh-count b{font-size:clamp(1.8rem, .8vw + 1.3rem, 2.4rem);font-weight:600;color:#F3D57A;line-height:1.05}.pfh-count .s{font-size:12.5px;color:#C9CED8;max-width:190px;line-height:1.45}
+@media (max-width:640px){.pfh-vrow{flex-direction:column;align-items:stretch;gap:16px}.pfh-count{display:grid;grid-template-columns:1fr auto;grid-template-areas:'l b' 's b';align-items:center;column-gap:12px;row-gap:2px;text-align:left;min-width:0;padding:12px 14px;border-radius:12px}.pfh-count .l{grid-area:l}.pfh-count .s{grid-area:s;max-width:none;font-size:12px}.pfh-count b{grid-area:b;font-size:1.7rem}}
 .pfh-day{display:flex;flex-direction:column;gap:8px}.pfh-day .row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .pfh-day .pct{display:inline-flex;align-items:center;gap:4px;font-size:15px;font-weight:600;color:#4ADE80;background:rgba(74,222,128,.12);border:1px solid rgba(74,222,128,.25);padding:5px 11px;border-radius:6px;font-variant-numeric:tabular-nums}
 .pfh-day .v{font-size:clamp(1.4rem, .6vw + 1.05rem, 1.85rem);font-weight:600;color:#4ADE80;line-height:1.1;font-variant-numeric:tabular-nums}.pfh-day.down .v{color:#F87171}
@@ -470,6 +473,7 @@ tr.click:hover td{background:var(--gold-soft)}
 .pfh-tile.cap b{color:#F3D57A}
 .pfh-tile.cap .l{font-size:clamp(15px, .5vw + 11px, 18px);font-weight:600;color:#fff;letter-spacing:.1px}
 .pfh-tile.cap .s{font-size:13.5px;color:#C9CED8}
+.pfh-tile .cnt{display:inline-block;vertical-align:middle;margin-left:6px;font-size:11.5px;font-weight:600;color:#E5E7EB;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);padding:2px 9px;border-radius:999px;letter-spacing:0}
 .pfh-tile.cap .usd{font-size:11.5px;font-weight:600;color:#F3D57A;border-color:rgba(212,175,55,.5)}
 .pfh-tile .s em.pend{font-style:normal;color:#F3D57A;font-weight:600}
 .pfh-mbar{width:min(220px,100%);height:5px;border-radius:3px;background:rgba(255,255,255,.10);margin-top:4px;overflow:hidden}
@@ -478,7 +482,8 @@ tr.click:hover td{background:var(--gold-soft)}
 .pfh-sel option{color:#111827;background:var(--surface)}
 .pfh-bar{display:flex;height:8px;border-radius:4px;overflow:hidden;background:rgba(255,255,255,.08);gap:2px}
 .pfh-bar span{background:linear-gradient(90deg,#8C6D14,#E8C65A)}.pfh-bar i{flex:1;background:#4ADE80}
-@media (max-width:1180px){ .pfh{grid-template-columns:minmax(0,1fr)} }
+.pfh-side::before{content:"";position:absolute;left:calc(-.5 * clamp(18px, 2.2vw, 40px));top:6%;bottom:6%;width:1.5px;opacity:.85;background:linear-gradient(180deg,transparent,rgba(232,198,90,.75) 18%,#F6E3A1 50%,rgba(232,198,90,.75) 82%,transparent);pointer-events:none}
+@media (max-width:1180px){ .pfh{grid-template-columns:minmax(0,1fr)} .pfh-side::before{left:4%;right:4%;top:calc(-.5 * clamp(18px, 2.2vw, 40px));bottom:auto;width:auto;height:1px;background:linear-gradient(90deg,transparent,rgba(232,198,90,.75) 18%,#F6E3A1 50%,rgba(232,198,90,.75) 82%,transparent)} }
 @media (max-width:640px){ .pfh-tile{padding:12px 14px;gap:10px} .pfh-tile .ic{width:34px;height:34px} }
 .asof{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:500;color:var(--gold-ink);background:var(--gold-soft);border:1px solid var(--gold-line);padding:4px 10px;border-radius:999px;white-space:nowrap}
 .asof b{font-weight:700;color:#5C470A}
@@ -487,7 +492,7 @@ tr.click:hover td{background:var(--gold-soft)}
 .asof svg{flex-shrink:0}
 .pf-more{align-self:flex-start;margin-top:auto;border:1px solid var(--gold-line);background:var(--gold-soft);color:var(--gold-ink);font:inherit;font-size:13px;font-weight:600;height:36px;padding:0 14px;border-radius:10px;cursor:pointer}
 .pf-more:hover{background:var(--gold-soft)}
-.memcard{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:10px;padding:16px;border-radius:14px;border:1px solid var(--line);background:var(--gold-soft);transition:border-color .15s,box-shadow .15s}
+.memcard{all:unset;cursor:pointer;container-type:inline-size;display:flex;flex-direction:column;gap:12px;padding:18px;border-radius:16px;border:1px solid var(--line);background:var(--surface);color:var(--ink);transition:border-color .15s,box-shadow .15s}
 .memcard:hover,.memcard:focus-visible{border-color:var(--gold);box-shadow:0 8px 20px -12px rgba(122,95,14,.35)}
 .held-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%, 15rem),1fr));gap:12px}
 .held-opt{position:relative;display:flex;align-items:center;gap:12px;padding:14px 14px 14px 48px;border-radius:14px;border:1.5px solid var(--line);background:var(--surface);cursor:pointer;transition:border-color .15s,background .15s}
@@ -1549,7 +1554,7 @@ function perfCard(data, bench, title = 'Performance vs Benchmark'){
   return `<section class="card"><div class="card-h"><h2>${title}</h2><span class="chip">${bench} ▾</span></div>
     <div class="pc-key"><span><i style="background:${PF.inv}"></i>Portfolio</span><span><i style="background:${PF.bench}"></i>${bench}</span><span style="color:var(--faint)">Hover on a period to see returns</span></div>
     ${perfBars(data, bench)}
-    <div class="note">1D to 6M returns are absolute; 1Y and above, and since inception, are annualised (XIRR). Only periods since the first investment are shown.</div></section>`;
+    <div class="note perf-note"><b>Note:</b> 1D to 6M returns are absolute; 1Y and above, and since inception, are annualised (XIRR). Only periods since the first investment are shown.</div></section>`;
 }
 const CAT_SHADES = ['#D4AF37', '#8C6D14', 'var(--chart-dark)', '#6B7280', '#D9D4C5'];
 function catCard(cats = CATS){
@@ -1596,8 +1601,9 @@ function pfHero(o){
   return `<section class="pfh"><span class="pfh-r1"></span><span class="pfh-r2"></span>
     <div class="pfh-main">
       <div class="pfh-top"><span class="pfh-eyebrow">${o.label}</span>${asOf(o.asOn, true)}</div>
-      <div class="pfh-vgrp"><div class="pfh-val num">${o.value}</div>
+      <div class="pfh-vrow"><div class="pfh-vgrp"><div class="pfh-val num">${o.value}</div>
       <div class="pfh-day${o.down ? ' down' : ''}"><span class="l">Day change</span><div class="row"><span class="v num">${o.down ? '−' : '+'}${o.dayAmt}</span><span class="pct num">${o.down ? '▼' : '▲'} ${o.dayPct}</span></div></div></div>
+      ${o.count && o.count.n ? `<div class="pfh-count"><span class="l">Investments</span><b class="num">${o.count.n}</b><span class="s">${o.count.parts}</span></div>` : ''}</div>
       ${o.side ? `<div class="pfh-stats"><div><span>Net investment</span><b class="num">${o.net}</b></div><div><span>Unrealised gain</span><b class="num gain">${o.gain}</b></div><div><span>XIRR</span><b class="num">${o.xirr}</b></div></div>` : ''}
     </div>
     <div class="pfh-side">
@@ -1664,6 +1670,11 @@ const heldKeys = () => Object.keys(SHORT).filter(k => HELD[k]);
 const famMembers = () => MEMBERS.filter(m => (m.id === 'self' || HELD[m.id]) && heldKeys().some(k => MEM_HOLD[m.id][k]));
 const hasFamily = () => famMembers().length > 1;
 const singleMode = () => !hasFamily() && heldKeys().length === 1;
+// an individual account (Self or a member) holding just one product skips its dashboard; Family · Combined always keeps it
+const memKeys = () => S.account === 'family' ? [] : heldKeys().filter(k => (MEM_HOLD[S.account] || {})[k]);
+const noDash = () => S.account !== 'family' && memKeys().length === 1;
+// the member whose own figures a product page shows (null for Self and Family)
+const pageMember = () => S.account !== 'family' && MEM_PRODUCTS[S.account] ? curMember() : null;
 const ROUTE_OF = { pms: 'pms', mf: 'mf', sif: 'sif', aif: 'aif', gift: 'gift' };
 function previewBanner(){
   if (allHeld()) return '';
@@ -1679,10 +1690,10 @@ function setHeld(k, on){
 function presetHeld(keys, fam){ Object.keys(SHORT).forEach(k => { HELD[k] = keys.includes(k); }); if (fam !== undefined){ HELD.spouse = fam; HELD.huf = fam; } if (!hasFamily()) S.account = 'self'; saveHeld(); render(); }
 function openPreview(){ if (singleMode()){ S.account = 'self'; go(ROUTE_OF[heldKeys()[0]]); } else { S.account = 'self'; go('home'); } }
 function capTilesFor(list){
-  const tile = (p, ic, val, sub) => `<a href="#${p.route}" class="pfh-tile cap"><span class="ic">${svg(ic, 18, 2.2)}</span><div class="tx"><span class="l">${p.name} · current value${p.k === 'gift' ? ' <span class="usd">USD</span>' : ''}</span><span class="s">${sub}</span><div class="pfh-mbar"><span style="width:${p.cap.pct}%"></span></div></div><b class="num">${val}</b></a>`;
+  const tile = (p, ic, val, sub) => `<a href="#${p.route}" class="pfh-tile cap"><span class="ic">${svg(ic, 18, 2.2)}</span><div class="tx"><span class="l">${p.name} · current value${p.k === 'gift' ? ' <span class="usd">USD</span>' : ''}${p.cnt ? ` <span class="cnt">${p.cnt} scheme${p.cnt > 1 ? 's' : ''}</span>` : ''}</span><span class="s">${sub}</span><div class="pfh-mbar"><span style="width:${p.cap.pct}%"></span></div></div><b class="num">${val}</b></a>`;
   if (list.length === 1){ const p = list[0], g = p.k === 'gift', m = v => v, usdT = g ? ' <span class="usd">USD</span>' : '';
     return `<div class="pfh-tiles">
-      <a href="#${p.route}" class="pfh-tile cap"><span class="ic">${svg(g ? 'globe' : 'grid', 18, 2.2)}</span><div class="tx"><span class="l">${p.name} · current value${usdT}</span><span class="s">As on 08 Oct 2026</span></div><b class="num">${g ? usd(p.value / FX) : inr(p.value)}</b></a>
+      <a href="#${p.route}" class="pfh-tile cap"><span class="ic">${svg(g ? 'globe' : 'grid', 18, 2.2)}</span><div class="tx"><span class="l">${p.name} · current value${usdT}${p.cnt ? ` <span class="cnt">${p.cnt} scheme${p.cnt > 1 ? 's' : ''}</span>` : ''}</span><span class="s">As on 08 Oct 2026</span></div><b class="num">${g ? usd(p.value / FX) : inr(p.value)}</b></a>
       <a href="#${p.route}" class="pfh-tile cap"><span class="ic g">${svg('arrowup', 18, 2.2)}</span><div class="tx"><span class="l">${p.name} · called</span><span class="s"><em style="font-style:normal;color:#4ADE80;font-weight:600">${p.cap.pct}%</em> of ${p.cap.commit} committed</span><div class="pfh-mbar"><span style="width:${p.cap.pct}%"></span></div></div><b class="num" style="color:#fff">${p.cap.called}</b></a>
       <a href="#${p.route}" class="pfh-tile cap hl"><span class="ic">${svg('arrowdown', 18, 2.2)}</span><div class="tx"><span class="l">${p.name} · pending</span><span class="s">Due on future capital calls</span></div><b class="num">${p.cap.pend}</b></a>
     </div>`; }
@@ -1696,6 +1707,8 @@ const MEM_PRODUCTS = {
 const curMember = () => MEMBERS.find(m => m.id === S.account) || MEMBERS[0];
 // products the currently selected person can see (Self / Family: everything ticked; a member: only what they hold)
 const visHeld = k => HELD[k] && (!MEM_PRODUCTS[S.account] || !!MEM_PRODUCTS[S.account][k]);
+// number of schemes / strategies one account holds in a product (read from the product's sub line, e.g. '3 strategies')
+const invCount = (k, id) => parseInt(id === 'self' ? (PRODUCTS.find(p => p.k === k) || {}).sub : ((MEM_PRODUCTS[id] || {})[k] || {}).sub) || 0;
 function dashHero(list, fam, who){
   const dom = list.filter(p => !p.cap), caps = list.filter(p => p.cap);
   const pre = fam ? 'Family · ' : (who ? who + ' · ' : '');
@@ -1707,9 +1720,13 @@ function dashHero(list, fam, who){
   const dpct = day / (val - day) * 100, gain = val - inv;
   const base = [0.9593, 0.9638, 0.9573, 0.9692, 0.9737, 0.9707, 0.9801, 0.9846, 0.9816, 0.9911, 0.9950, 1];
   const xirr = dom.length === 1 ? dom[0].ret.split(' ')[0] : (fam ? '+5.62%' : who ? '+7.12%' : '+5.46%');
-  return pfHero({ label: pre + dom.map(p => SHORT[p.k]).join(' + ') + ' · Current Value', value: inr(val), valN: val, netN: inv, asOn: '07 Jun 2026', down: day < 0, dayAmt: inr(Math.abs(day)), dayPct: (dpct >= 0 ? '+' : '−') + Math.abs(dpct).toFixed(2) + '%',
+  const ids = fam ? famMembers().map(m => m.id) : [S.account];
+  const cntOf = k => ids.reduce((a, id) => a + ((MEM_HOLD[id] || {})[k] ? invCount(k, id) : 0), 0);
+  const parts = dom.map(p => [SHORT[p.k], cntOf(p.k)]).filter(x => x[1]);
+  const count = { n: parts.reduce((a, x) => a + x[1], 0), parts: parts.map(([l, n]) => `<span style="white-space:nowrap">${l} ${n}</span>`).join(' · ') };
+  return pfHero({ count, label: pre + dom.map(p => SHORT[p.k]).join(' + ') + ' · Current Value', value: inr(val), valN: val, netN: inv, asOn: '07 Jun 2026', down: day < 0, dayAmt: inr(Math.abs(day)), dayPct: (dpct >= 0 ? '+' : '−') + Math.abs(dpct).toFixed(2) + '%',
     trend: base.map(f => f * val / 1e5), from: cr(val * base[0]), to: cr(val), net: inr(inv), netSub: dom.map(p => `${SHORT[p.k]} ${cr(p.inv)}`).join(' · '), gain: inr(gain), gainPct: (gain >= 0 ? '+' : '−') + Math.abs(gain / inv * 100).toFixed(2) + '%', xirr,
-    side: caps.length ? capTilesFor(caps) : '' });
+    side: caps.length ? capTilesFor(caps.map(p => ({ ...p, cnt: cntOf(p.k) }))) : '' });
 }
 V.home = () => {
   if (S.account === 'family') return V.family();
@@ -1738,10 +1755,16 @@ V.family = () => {
   return `<div class="pf">
   ${dashHero(fp, true)}
   <section class="card"><div class="card-h"><h2>Member-wise</h2><span class="side-note">${dom.length ? dom.map(p => SHORT[p.k]).join(' + ') + ' · ' : ''}select a member to view their dashboard</span></div>
-    <div class="pf-3" style="gap:12px">${mems.map(m => { const sh = tv ? (m.v / tv * 100) : 0; return `<button type="button" data-member="${m.id}" class="memcard"><div style="display:flex;align-items:center;gap:12px"><span class="avatar" style="width:40px;height:40px;font-size:13px">${m.ini}</span><div style="flex:1;min-width:0;text-align:left"><b>${m.name}</b> <span class="muted" style="font-size:12px">· ${m.rel}</span></div><span class="muted" style="font-size:16px">›</span></div>
-      ${m.v ? `<div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px"><span style="display:flex;align-items:baseline;gap:8px;flex-wrap:wrap"><b class="num" style="font-size:1.35rem">${inr(m.v)}</b><span class="muted" style="font-size:11.5px;font-weight:600">${m.prods.filter(x => ['PMS', 'MF', 'SIF'].includes(x)).join('+')}</span></span><span class="num" style="font-size:12.5px;font-weight:600;color:var(--gold-ink)">${sh.toFixed(2)}%</span></div>
-      <div class="bar"><span style="width:${sh}%;background:linear-gradient(90deg,#B8962E,#E8C65A)"></span></div>` : ''}
-      <div class="muted" style="font-size:12px;text-align:left;min-height:1.2em">${m.extra ? (m.v ? '+ ' : '') + m.extra : ''}</div></button>`; }).join('')}</div></section>
+    <div class="pf-3" style="gap:12px">${mems.map(m => { const sh = tv ? (m.v / tv * 100) : 0;
+      const src = k => (MEM_PRODUCTS[m.id] || {})[k] || (m.id === 'self' ? PRODUCTS.find(p => p.k === k) : null);
+      const ks = dom.map(p => p.k).filter(k => MEM_HOLD[m.id][k] && src(k));
+      const inv = ks.reduce((a, k) => a + (src(k).inv || 0), 0);
+      const gain = m.v - inv, gp = inv ? gain / inv * 100 : 0;
+      return `<button type="button" data-member="${m.id}" class="memcard">
+      <div class="pc-head"><div class="pc-id"><span class="avatar" style="width:44px;height:44px;font-size:13px">${m.ini}</span><div class="pc-name" style="text-align:left"><b style="font-size:1.05rem">${m.name}</b> <span class="muted" style="font-size:12px">· ${m.rel}</span><div class="muted" style="font-size:.8rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${m.prods.join(' · ')}${inv ? `<br>Net invested ${cr(inv)}` : ''}</div></div></div></div>
+      ${m.v ? `<div class="pc-vrow"><div class="num" style="font-size:1.5rem;font-weight:600;letter-spacing:-.4px">${cr(m.v)}</div>${inv ? `<span class="pc-ret ${gain < 0 ? 'down-t' : 'up-t'}">${gain < 0 ? '−' : '+'}${cr(Math.abs(gain))} gain (${gp.toFixed(2)}%)</span>` : ''}</div>
+      <div style="display:flex;align-items:center;gap:10px"><div class="bar" style="flex:1"><span style="width:${sh.toFixed(1)}%;background:linear-gradient(90deg,#B8962E,#E8C65A)"></span></div><span class="muted" style="font-size:.8rem;white-space:nowrap">${sh.toFixed(1)}% of ${dom.map(p => SHORT[p.k]).join('+')}</span></div>` : ''}
+      ${m.extra ? `<div class="muted" style="font-size:.8rem;text-align:left">${m.v ? '+ ' : ''}${m.extra}</div>` : ''}</button>`; }).join('')}</div></section>
   <div class="card-h"><h2>Family Invested Products</h2><span class="side-note">Totals of all members · tap for details</span></div>
   ${prodCards(fp, val, dom.map(p => SHORT[p.k]).join('+'))}
   ${quickActions()}
@@ -1826,26 +1849,29 @@ const famAgg = (rows, key) => { const g = {}; rows.forEach(x => { g[x[key]] = (g
 const famDate = d => new Date(d).getTime();
 V.pms = () => {
   const fam = S.account === 'family';
-  const ROWS = fam ? [...PMS_SCHEMES.map(x => ({ ...x, who: 'Self' })),
+  const mem = pageMember(), mpp = mem && MEM_PRODUCTS[S.account].pms;
+  const ALL = [...PMS_SCHEMES.map(x => ({ ...x, who: 'Self' })),
     { ...PMS_SCHEMES[1], who: 'Spouse', since: '10 Jun 2024', val: 8200000, inv: 7500000, ret: '+9.33%' },
-    { ...PMS_SCHEMES[2], who: 'HUF', since: '04 Nov 2024', val: 4850000, inv: 4500000, ret: '+7.78%' }] : PMS_SCHEMES;
+    { ...PMS_SCHEMES[2], who: 'HUF', since: '04 Nov 2024', val: 4850000, inv: 4500000, ret: '+7.78%' }];
+  const ROWS = fam ? ALL : mem ? ALL.filter(x => x.who === mem.rel) : PMS_SCHEMES;
   const tot = ROWS.reduce((a, s) => a + s.val, 0), invT = ROWS.reduce((a, s) => a + s.inv, 0);
-  const TX = fam ? [...PMS_TX.map(x => ({ ...x, scheme: x.scheme + ' · Self' })),
+  const ATX = [...PMS_TX.map(x => ({ ...x, scheme: x.scheme + ' · Self' })),
     { scheme: 'Stallion Asset - Core Fund · Spouse', amc: 'Stallion Asset', date: '12 May 2026', type: 'Addition', amt: '₹25,00,000' },
     { scheme: 'Stallion Asset - Core Fund · Spouse', amc: 'Stallion Asset', date: '10 Jun 2024', type: 'Addition', amt: '₹50,00,000' },
-    { scheme: 'Buoyant - Opportunities · HUF', amc: 'Buoyant Capital', date: '04 Nov 2024', type: 'Addition', amt: '₹45,00,000' }].sort((x, y) => famDate(y.date) - famDate(x.date)) : PMS_TX;
+    { scheme: 'Buoyant - Opportunities · HUF', amc: 'Buoyant Capital', date: '04 Nov 2024', type: 'Addition', amt: '₹45,00,000' }].sort((x, y) => famDate(y.date) - famDate(x.date));
+  const TX = fam ? ATX : mem ? ATX.filter(t => t.scheme.endsWith(' · ' + mem.rel)).map(t => ({ ...t, scheme: t.scheme.slice(0, -(' · ' + mem.rel).length) })) : PMS_TX;
   const sh = ['#D4AF37', 'var(--chart-dark)', '#E7D69A'];
   const amc = famAgg(ROWS, 'amc').map(([name, v], i) => ({ name, color: sh[i], v: v / tot * 100 }));
   const sch = famAgg(ROWS, 'name').map(([name, v], i) => ({ name, color: sh[i], v: v / tot * 100 }));
   const asset = [{ name: 'Equity', color: '#D4AF37', v: 96.14, dp: 2 }, { name: 'Cash', color: 'var(--chart-dark)', v: 3.86, dp: 2 }];
   return `<div class="pf">
-  ${pfHero(fam ? famHero('PMS', tot, invT, 219740, '+4.86%', [1.548, 1.552, 1.541, 1.566, 1.574, 1.569, 1.588, 1.596, 1.590, 1.607, 1.615, 1.628], 1e7, 'Self ₹1.55 Cr · Spouse ₹75.00 L · HUF ₹45.00 L', 'NIFTY 50 · +3.40%') : { label: 'PMS Portfolio · Current Value', value: '₹1,62,77,489', valN: 16277489, netN: 15500000, asOn: '07 Jun 2026', dayAmt: '₹1,21,840', dayPct: '+0.75%', trend: [1.548, 1.552, 1.541, 1.566, 1.574, 1.569, 1.588, 1.596, 1.590, 1.607, 1.615, 1.628], from: '₹1.55 Cr', to: '₹1.63 Cr', net: '₹1,55,00,000', netSub: 'Total inflow less outflow', gain: '₹7,77,489', gainPct: '+5.02%', xirr: '+4.12%', bench: 'NIFTY 50 · +3.40%' })}
-  ${miniStats([['Inflow', fam ? cr(invT) : '₹1.55 Cr', 'arrowup', 'up'], ['Outflow', '₹360', 'arrowdown', 'down'], ['AMCs', '3', 'grid'], ['Strategies', '3', 'act']])}
+  ${pfHero(fam ? famHero('PMS', tot, invT, 219740, '+4.86%', [1.548, 1.552, 1.541, 1.566, 1.574, 1.569, 1.588, 1.596, 1.590, 1.607, 1.615, 1.628], 1e7, 'Self ₹1.55 Cr · Spouse ₹75.00 L · HUF ₹45.00 L', 'NIFTY 50 · +3.40%') : mem ? { ...famHero('PMS', tot, invT, mpp.day, mpp.ret.split(' ')[0], [1.548, 1.552, 1.541, 1.566, 1.574, 1.569, 1.588, 1.596, 1.590, 1.607, 1.615, 1.628], 1e7, 'Total inflow less outflow', 'NIFTY 50 · +3.40%'), label: mem.name + ' · PMS · Current Value' } : { label: 'PMS Portfolio · Current Value', value: '₹1,62,77,489', valN: 16277489, netN: 15500000, asOn: '07 Jun 2026', dayAmt: '₹1,21,840', dayPct: '+0.75%', trend: [1.548, 1.552, 1.541, 1.566, 1.574, 1.569, 1.588, 1.596, 1.590, 1.607, 1.615, 1.628], from: '₹1.55 Cr', to: '₹1.63 Cr', net: '₹1,55,00,000', netSub: 'Total inflow less outflow', gain: '₹7,77,489', gainPct: '+5.02%', xirr: '+4.12%', bench: 'NIFTY 50 · +3.40%' })}
+  ${miniStats([['Inflow', fam || mem ? cr(invT) : '₹1.55 Cr', 'arrowup', 'up'], ['Outflow', mem ? '₹0' : '₹360', 'arrowdown', 'down'], ['AMCs', String(amc.length), 'grid'], ['Strategies', String(ROWS.length), 'act']])}
   ${perfCard(PERF_PMS, 'NIFTY 50')}
-  <section class="card"><div class="card-h"><h2>Invested Schemes</h2><span class="side-note">${fam ? ROWS.length + ' AMCs · ' + ROWS.length + ' Schemes' : '3 AMCs · 3 schemes'}</span></div><div class="tblwrap"><table><thead><tr><th>Scheme</th>${fam ? '<th>Member</th>' : ''}<th class="hide-sm">Category</th><th class="hide-sm">Inception</th><th class="hide-sm r">Net investment</th><th class="r">Current value</th><th class="hide-sm r">Gain</th><th class="hide-sm r">Weight</th><th class="r">Returns (SI)</th></tr></thead><tbody>
+  <section class="card"><div class="card-h"><h2>Invested Schemes</h2><span class="side-note">${fam ? ROWS.length + ' AMCs · ' + ROWS.length + ' Schemes' : mem ? amc.length + (amc.length > 1 ? ' AMCs' : ' AMC') + ' · ' + ROWS.length + (ROWS.length > 1 ? ' schemes' : ' scheme') : '3 AMCs · 3 schemes'}</span></div><div class="tblwrap"><table><thead><tr><th>Scheme</th>${fam ? '<th>Member</th>' : ''}<th class="hide-sm">Category</th><th class="hide-sm">Inception</th><th class="hide-sm r">Net investment</th><th class="r">Current value</th><th class="hide-sm r">Gain</th><th class="hide-sm r">Weight</th><th class="r">Returns (SI)</th></tr></thead><tbody>
     ${ROWS.map(s => `<tr class="click" data-go="pms-scheme"><td><div style="display:flex;align-items:center;gap:12px">${logo(s.logo)}<div style="min-width:0"><b style="font-weight:600">${s.name}</b><div class="muted" style="font-size:12px">${s.amc}</div></div></div></td>${fam ? `<td><span class="pf-tag">${s.who}</span></td>` : ''}<td class="hide-sm"><span class="cat">${s.cat}</span></td><td class="hide-sm muted">${s.since}</td><td class="hide-sm r num">${inr(s.inv)}</td><td class="r num"><b style="font-weight:600">${inr(s.val)}</b></td><td class="hide-sm r num up-t">${inr(s.val - s.inv)}</td><td class="hide-sm r num muted">${(s.val / tot * 100).toFixed(1)}%</td><td class="r num up-t"><b style="font-weight:600">${s.ret}</b></td></tr>`).join('')}
   </tbody></table></div></section>
-  <div class="pf-3">${donutCard('AMC Summary', '% of current value', amc, '3', 'AMCs')}${donutCard('Scheme Summary', '% of current value', sch, '3', 'Schemes')}${donutCard('Asset Allocation', asOf('15 May 2026'), asset, '96.1%', 'Equity')}</div>
+  <div class="pf-3">${donutCard('AMC Summary', '% of current value', amc, String(amc.length), amc.length > 1 ? 'AMCs' : 'AMC')}${donutCard('Scheme Summary', '% of current value', sch, String(sch.length), sch.length > 1 ? 'Schemes' : 'Scheme')}${donutCard('Asset Allocation', asOf('15 May 2026'), asset, '96.1%', 'Equity')}</div>
   ${catCard()}
   <div class="pf-2">${holdingsCard()}</div>
   ${txCard(TX)}
@@ -2015,24 +2041,26 @@ V['mf-scheme'] = () => {
 };
 V.mf = () => {
   const fam = S.account === 'family';
-  const ROWS = fam ? [...MF_DATA.schemes.map((x, i) => ({ ...x, who: 'Self', idx: i })),
-    { ...MF_DATA.schemes[0], who: 'Spouse', idx: 0, mode: 'SIP ₹25,000 / month', since: '16 Sep 2024', inv: 2500000, val: 2800000, ret: '+12.0%' }] : MF_DATA.schemes;
-  const D = { ...MF_DATA, schemes: ROWS, tx: fam ? [...MF_DATA.tx.map(x => ({ ...x, scheme: x.scheme + ' · Self' })),
+  const mem = pageMember(), mpp = mem && MEM_PRODUCTS[S.account].mf;
+  const ALL = [...MF_DATA.schemes.map((x, i) => ({ ...x, who: 'Self', idx: i })),
+    { ...MF_DATA.schemes[0], who: 'Spouse', idx: 0, mode: 'SIP ₹25,000 / month', since: '16 Sep 2024', inv: 2500000, val: 2800000, ret: '+12.0%' }];
+  const ROWS = fam ? ALL : mem ? ALL.filter(x => x.who === mem.rel) : MF_DATA.schemes;
+  const D = { ...MF_DATA, schemes: ROWS, tx: (ATX => fam ? ATX : mem ? ATX.filter(t => t.scheme.endsWith(' · ' + mem.rel)).map(t => ({ ...t, scheme: t.scheme.slice(0, -(' · ' + mem.rel).length) })) : MF_DATA.tx)([...MF_DATA.tx.map(x => ({ ...x, scheme: x.scheme + ' · Self' })),
     { scheme: 'Motilal Oswal Midcap Fund · Spouse', amc: 'Motilal Oswal Mutual Fund', date: '05 Jun 2026', type: 'Addition', amt: '₹25,000' },
-    { scheme: 'Motilal Oswal Midcap Fund · Spouse', amc: 'Motilal Oswal Mutual Fund', date: '16 Sep 2024', type: 'Addition', amt: '₹25,000' }].sort((x, y) => famDate(y.date) - famDate(x.date)) : MF_DATA.tx };
+    { scheme: 'Motilal Oswal Midcap Fund · Spouse', amc: 'Motilal Oswal Mutual Fund', date: '16 Sep 2024', type: 'Addition', amt: '₹25,000' }].sort((x, y) => famDate(y.date) - famDate(x.date))) };
   const tot = D.schemes.reduce((a, x) => a + x.val, 0), inv = D.schemes.reduce((a, x) => a + x.inv, 0);
   const sh = ['#D4AF37', 'var(--chart-dark)'];
   const amc = famAgg(ROWS, 'amc').map(([name, v], i) => ({ name, color: sh[i], v: v / tot * 100 }));
   const sch = famAgg(ROWS, 'name').map(([name, v], i) => ({ name, color: sh[i], v: v / tot * 100 }));
   const asset = [{ name: 'Equity', color: '#D4AF37', v: 96.60, dp: 2 }, { name: 'Cash', color: 'var(--chart-dark)', v: 3.40, dp: 2 }];
   return `<div class="pf">
-  ${pfHero(fam ? famHero('Mutual Funds', tot, inv, 14010, '+13.10%', [11.62, 11.70, 11.55, 11.81, 11.92, 11.86, 12.04, 12.13, 12.08, 12.26, 12.37, 12.49], 1e5, 'Self ₹10.00 L · Spouse ₹25.00 L') : { label: 'Mutual Funds · Current Value', value: inr(tot), valN: tot, netN: inv, asOn: '07 Jun 2026', dayAmt: '₹4,210', dayPct: '+0.34%', trend: [11.62, 11.70, 11.55, 11.81, 11.92, 11.86, 12.04, 12.13, 12.08, 12.26, 12.37, 12.49], from: '₹11.62 L', to: '₹12.49 L', net: inr(inv), netSub: 'SIP ₹6.00 L · Lumpsum ₹4.00 L', gain: inr(tot - inv), gainPct: '+' + ((tot - inv) / inv * 100).toFixed(2) + '%', xirr: '+14.20%' })}
-  ${miniStats([['Inflow', fam ? cr(inv) : '₹10.00 L', 'arrowup', 'up'], ['Outflow', '₹0', 'arrowdown', 'down'], ['AMCs', '2', 'grid'], ['Schemes', '2', 'act']])}
+  ${pfHero(fam ? famHero('Mutual Funds', tot, inv, 14010, '+13.10%', [11.62, 11.70, 11.55, 11.81, 11.92, 11.86, 12.04, 12.13, 12.08, 12.26, 12.37, 12.49], 1e5, 'Self ₹10.00 L · Spouse ₹25.00 L') : mem && mpp ? { ...famHero('Mutual Funds', tot, inv, mpp.day, mpp.ret.split(' ')[0], [11.62, 11.70, 11.55, 11.81, 11.92, 11.86, 12.04, 12.13, 12.08, 12.26, 12.37, 12.49], 1e5, 'Total inflow less outflow'), label: mem.name + ' · Mutual Funds · Current Value' } : { label: 'Mutual Funds · Current Value', value: inr(tot), valN: tot, netN: inv, asOn: '07 Jun 2026', dayAmt: '₹4,210', dayPct: '+0.34%', trend: [11.62, 11.70, 11.55, 11.81, 11.92, 11.86, 12.04, 12.13, 12.08, 12.26, 12.37, 12.49], from: '₹11.62 L', to: '₹12.49 L', net: inr(inv), netSub: 'SIP ₹6.00 L · Lumpsum ₹4.00 L', gain: inr(tot - inv), gainPct: '+' + ((tot - inv) / inv * 100).toFixed(2) + '%', xirr: '+14.20%' })}
+  ${miniStats([['Inflow', fam || mem ? cr(inv) : '₹10.00 L', 'arrowup', 'up'], ['Outflow', '₹0', 'arrowdown', 'down'], ['AMCs', String(amc.length), 'grid'], ['Schemes', String(ROWS.length), 'act']])}
   ${perfCard(D.perf, 'NIFTY 500 TRI')}
-  <section class="card"><div class="card-h"><h2>Invested Schemes</h2><span class="side-note">Regular plans · ${fam ? ROWS.length + ' AMCs · ' + ROWS.length + ' Schemes' : '2 AMCs · 2 schemes'}</span></div><div class="tblwrap"><table><thead><tr><th>Scheme</th>${fam ? '<th>Member</th>' : ''}<th class="hide-sm">Category</th><th class="hide-sm">Mode</th><th class="hide-sm r">Net investment</th><th class="r">Current value</th><th class="hide-sm r">Gain</th><th class="hide-sm r">Weight</th><th class="r">Returns (XIRR)</th></tr></thead><tbody>
+  <section class="card"><div class="card-h"><h2>Invested Schemes</h2><span class="side-note">Regular plans · ${fam ? ROWS.length + ' AMCs · ' + ROWS.length + ' Schemes' : mem ? amc.length + (amc.length > 1 ? ' AMCs' : ' AMC') + ' · ' + ROWS.length + (ROWS.length > 1 ? ' schemes' : ' scheme') : '2 AMCs · 2 schemes'}</span></div><div class="tblwrap"><table><thead><tr><th>Scheme</th>${fam ? '<th>Member</th>' : ''}<th class="hide-sm">Category</th><th class="hide-sm">Mode</th><th class="hide-sm r">Net investment</th><th class="r">Current value</th><th class="hide-sm r">Gain</th><th class="hide-sm r">Weight</th><th class="r">Returns (XIRR)</th></tr></thead><tbody>
     ${D.schemes.map((x, i) => `<tr class="click" data-go="mf-scheme" data-idx="${x.idx ?? i}"><td><div style="display:flex;align-items:center;gap:12px">${logo(x.logo)}<div style="min-width:0"><b style="font-weight:600">${x.name}</b><div class="muted" style="font-size:12px">${x.amc}</div></div></div></td>${fam ? `<td><span class="pf-tag">${x.who}</span></td>` : ''}<td class="hide-sm"><span class="cat">${x.cat}</span></td><td class="hide-sm muted">${x.mode}</td><td class="hide-sm r num">${inr(x.inv)}</td><td class="r num"><b style="font-weight:600">${inr(x.val)}</b></td><td class="hide-sm r num up-t">${inr(x.val - x.inv)}</td><td class="hide-sm r num muted">${(x.val / tot * 100).toFixed(1)}%</td><td class="r num up-t"><b style="font-weight:600">${x.ret}</b></td></tr>`).join('')}
   </tbody></table></div></section>
-  <div class="pf-3">${donutCard('AMC Summary', '% of current value', amc, '2', 'AMCs')}${donutCard('Scheme Summary', '% of current value', sch, '2', 'Schemes')}${donutCard('Asset Allocation', asOf('31 May 2026'), asset, '96.6%', 'Equity')}</div>
+  <div class="pf-3">${donutCard('AMC Summary', '% of current value', amc, String(amc.length), amc.length > 1 ? 'AMCs' : 'AMC')}${donutCard('Scheme Summary', '% of current value', sch, String(sch.length), sch.length > 1 ? 'Schemes' : 'Scheme')}${donutCard('Asset Allocation', asOf('31 May 2026'), asset, '96.6%', 'Equity')}</div>
   ${catCard(D.cats)}
   <div class="pf-2">${holdingsCard(D.holdings, D.holdingsMore, D.sectors, D.sectorsMore)}</div>
   ${txCard(D.tx)}
@@ -2089,7 +2117,7 @@ function requestsView(sub){
 V.requests = () => requestsView('Raise and track purchases, redemptions and SIPs.');
 function famCapTiles(){
   const aif = PRODUCTS.find(p => p.k === 'aif'), gift = PRODUCTS.find(p => p.k === 'gift');
-  const tile = (p, ic, val, sub) => `<a href="#${p.route}" class="pfh-tile cap"><span class="ic">${svg(ic, 18, 2.2)}</span><div class="tx"><span class="l">${p.name} · current value${p.k === 'gift' ? ' <span class="usd">USD</span>' : ''}</span><span class="s">${sub}</span><div class="pfh-mbar"><span style="width:${p.cap.pct}%"></span></div></div><b class="num">${val}</b></a>`;
+  const tile = (p, ic, val, sub) => `<a href="#${p.route}" class="pfh-tile cap"><span class="ic">${svg(ic, 18, 2.2)}</span><div class="tx"><span class="l">${p.name} · current value${p.k === 'gift' ? ' <span class="usd">USD</span>' : ''}${p.cnt ? ` <span class="cnt">${p.cnt} scheme${p.cnt > 1 ? 's' : ''}</span>` : ''}</span><span class="s">${sub}</span><div class="pfh-mbar"><span style="width:${p.cap.pct}%"></span></div></div><b class="num">${val}</b></a>`;
   return `<div class="pfh-tiles two">
     ${tile(aif, 'grid', inr(aif.value), `Called ${aif.cap.called} of ${aif.cap.commit} · <em class="pend">${aif.cap.pend} pending</em>`)}
     ${tile(gift, 'globe', usd(gift.value / FX), `Called ${gift.cap.called} of ${gift.cap.commit} · <em class="pend">${gift.cap.pend} pending</em>`)}
@@ -3153,7 +3181,7 @@ function shell(r, body){
     const isP = PCOL[k], icon = isP ? `<span class="dot" style="background:${PCOL[k][0]};color:${PCOL[k][1]}">${ic}</span>` : `<span class="dot">${svg(ic, 18)}</span>`;
     return `<a class="navitem" href="#${k}" title="${label}" ${k === act ? 'aria-current="page"' : ''}>${icon}<span class="nv-l">${label}</span></a>`;
   };
-  const sideNav = dist ? nav.map(navItem).join('') : (singleMode() ? '' : '<div class="navlabel">Combined</div>' + navItem(nav[0])) + '<div class="navlabel">Product Wise Split</div>' + nav.slice(1, 6).filter(n => visHeld(n[0])).map(navItem).join('') + '<div class="navlabel">Activity</div>' + nav.slice(6).map(navItem).join('');
+  const sideNav = dist ? nav.map(navItem).join('') : (singleMode() || noDash() ? '' : '<div class="navlabel">Combined</div>' + navItem(nav[0])) + '<div class="navlabel">Product Wise Split</div>' + nav.slice(1, 6).filter(n => visHeld(n[0])).map(navItem).join('') + '<div class="navlabel">Activity</div>' + nav.slice(6).map(navItem).join('');
   const crumb = PARENT[r] ? `<div class="crumb"><a href="#${PARENT[r][0]}">${PARENT[r][1]}</a> / ${TITLES[r]}</div>` : `<div class="crumb">${dist ? (INTERNAL ? 'MyAlternates · Internal team' : 'Sthree Events &amp; Marketing · Distributor') : (S.viewingAs ? 'Viewing ' + esc(S.viewingAs) : (S.account === 'family' ? 'Sai Kumar · Family' : curMember().name + ' · ' + curMember().rel))}</div>`;
   const back = PARENT[r] ? `<a class="iconbtn" href="#${PARENT[r][0]}" aria-label="Back">${svg('back', 20, 2)}</a>` : '';
   const acctName = S.account === 'family' ? 'Family · Combined' : (S.viewingAs ? S.viewingAs : curMember().name + ' · ' + curMember().rel);
@@ -3164,10 +3192,10 @@ function shell(r, body){
     : !hasFamily() ? `<div class="acct"><div class="acctbtn" style="cursor:default"><span class="avatar">SK</span><span class="acct-name"><small>Portfolio of</small>Sai Kumar · Self</span></div></div><a class="iconbtn bellbtn" href="#announcements" aria-label="Alerts, ${annCount()} need attention">${svg('bell', 20, 1.8)}${annCount() ? `<span class="bdot">${annCount()}</span>` : ''}</a>${themeBtn}${profBtn}`
     : `<div class="acct"><button class="acctbtn" type="button" id="acctBtn" aria-haspopup="true" aria-expanded="false"><span class="avatar">${S.account === 'family' ? svg('family', 16) : (S.viewingAs ? S.viewingAs.split(' ').map(w => w[0]).join('').slice(0, 2) : curMember().ini)}</span><span class="acct-name"><small>Viewing portfolio of</small>${esc(acctName)}</span><span class="acct-chev">${svg('down', 16, 2.4)}</span></button>
         <div class="menu" id="acctMenu" hidden><div class="mhead">View portfolio of</div>
-          <button type="button" data-member="family"><span class="avatar" style="background:var(--gold);color:#151B28">${svg('family', 16)}</span><span><div class="mname">Family · Combined</div><div class="msub">All 3 members · ₹3.60 Cr + AIF, GIFT</div></span><span class="sel ${S.account === 'family' ? 'on' : ''}"></span></button>
-          ${famMembers().map(m => `<button type="button" data-member="${m.id}"><span class="avatar" style="background:var(--line2);color:var(--ink)">${m.ini}</span><span><div class="mname">${m.name} <span class="msub">· ${m.rel}</span></div><div class="msub">${cr(m.value)} · ${m.products}</div></span><span class="sel ${S.account === m.id ? 'on' : ''}"></span></button>`).join('')}
+          <button type="button" data-member="family"><span class="avatar" style="background:var(--gold);color:#151B28">${svg('family', 16)}</span><span><div class="mname">Family · Combined</div><div class="msub">All 3 members</div></span><span class="sel ${S.account === 'family' ? 'on' : ''}"></span></button>
+          ${famMembers().map(m => `<button type="button" data-member="${m.id}"><span class="avatar" style="background:var(--line2);color:var(--ink)">${m.ini}</span><span><div class="mname">${m.name} <span class="msub">· ${m.rel}</span></div><div class="msub">${m.products}</div></span><span class="sel ${S.account === m.id ? 'on' : ''}"></span></button>`).join('')}
         </div></div><a class="iconbtn bellbtn" href="#announcements" aria-label="Alerts, ${annCount()} need attention">${svg('bell', 20, 1.8)}${annCount() ? `<span class="bdot">${annCount()}</span>` : ''}</a>${themeBtn}${profBtn}`;
-  const chips = dist ? '' : `<nav class="chiprow" aria-label="Products">${[['home', 'Dashboard'], ['pms', 'PMS'], ['mf', 'MF'], ['sif', 'SIF'], ['aif', 'AIF'], ['gift', 'GIFT IFSC'], ['holdings', 'Preview']].filter(([k]) => (!PCOL[k] || visHeld(k)) && !(k === 'home' && singleMode())).map(([k, l]) => `<a href="#${k}" ${k === act ? 'aria-current="page"' : ''}>${l}</a>`).join('')}</nav>`;
+  const chips = dist ? '' : `<nav class="chiprow" aria-label="Products">${[['home', 'Dashboard'], ['pms', 'PMS'], ['mf', 'MF'], ['sif', 'SIF'], ['aif', 'AIF'], ['gift', 'GIFT IFSC'], ['holdings', 'Preview']].filter(([k]) => (!PCOL[k] || visHeld(k)) && !(k === 'home' && (singleMode() || noDash()))).map(([k, l]) => `<a href="#${k}" ${k === act ? 'aria-current="page"' : ''}>${l}</a>`).join('')}</nav>`;
   const bottomItems = dist ? [['d-home', 'Dashboard', 'grid'], ['d-investors', 'Investors', 'users'], ['d-earnings', 'Earnings', 'rupee'], ['d-activities', 'Activities', 'act'], ['d-requests', 'Requests', 'req']] : [['home', 'Dashboard', 'grid'], ['txns', 'Transactions', 'swap'], ['requests', 'Requests', 'req'], ['signout', 'Sign out', 'out']];
   const banner = (S.viewingAs ? `<div class="banner">${svg('users', 18)}<span>Viewing <b>${esc(S.viewingAs)}</b>'s portfolio as distributor (sample data)</span><a href="#d-investors" data-exit-view>Back to investors</a></div>` : '');
   return `<div class="app${S.sideOff ? ' side-off' : ''}">
@@ -3283,7 +3311,8 @@ function render(){
     if (MEM_PRODUCTS[S.account] && !famMembers().some(m => m.id === S.account)) S.account = 'self';
     if (r === 'family' && !hasFamily()) r = 'home';
     if (singleMode() && (r === 'home' || r === 'family')){ r = ROUTE_OF[heldKeys()[0]]; location.replace('#' + r); }
-    if (PCOL[r] && !visHeld(r)){ r = singleMode() ? ROUTE_OF[heldKeys()[0]] : 'home'; location.replace('#' + r); }
+    else if (r === 'home' && noDash()){ r = ROUTE_OF[memKeys()[0]]; location.replace('#' + r); }
+    if (PCOL[r] && !visHeld(r)){ r = singleMode() ? ROUTE_OF[heldKeys()[0]] : noDash() ? ROUTE_OF[memKeys()[0]] : 'home'; location.replace('#' + r); }
   }
   if (r === 'explore' || r === 'explore-scheme'){ r = S.role === 'distributor' ? 'd-home' : 'home'; location.replace('#' + r); }
   if (S.role === 'distributor' && !S.viewingAs && INV_ROUTES.includes(r)) r = 'd-home';
@@ -3344,8 +3373,10 @@ function checkOtp(){
   finishLogin();
 }
 function finishLogin(){
-  S.role = S.loginRole; S.viewingAs = null; S.account = 'self'; S.useOtp = false; S.resetting = false; S.otpOk = null;
-  go(S.role === 'distributor' ? 'd-home' : 'home');
+  S.role = S.loginRole; S.viewingAs = null; S.useOtp = false; S.resetting = false; S.otpOk = null;
+  // investors with linked family members land on Family · Combined; everyone else on their own dashboard
+  S.account = S.role !== 'distributor' && hasFamily() ? 'family' : 'self';
+  go(S.role === 'distributor' ? 'd-home' : S.account === 'family' ? 'family' : 'home');
 }
 function pinError(msg){
   const err = document.getElementById('pinErr'); if (err) err.textContent = msg;
