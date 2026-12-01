@@ -1,4 +1,31 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
+.invv{position:fixed;inset:0;z-index:9999;background:rgba(17,24,39,.62);display:flex;flex-direction:column}
+.invv-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 16px;background:#151B28;color:#fff;flex-wrap:wrap}
+.invv-tt{display:flex;align-items:center;gap:10px;min-width:0;font-size:14px}.invv-tt b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.invv-chip{font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:999px;background:#E5E7EB;color:#374151}.invv-chip.es{background:#DCFCE7;color:#166534}.invv-chip.dr{background:#FEF3C7;color:#92400E}
+.invv-act{display:flex;gap:8px}
+.invv-btn{all:unset;cursor:pointer;font-size:13px;font-weight:700;padding:8px 14px;border-radius:9px;background:#D4AF37;color:#151B28}.invv-btn.x{background:rgba(255,255,255,.12);color:#fff}
+.invv-btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.invv-body{flex:1;overflow:auto;padding:20px 16px 40px}
+.invv-paper{position:relative;overflow:hidden;max-width:680px;margin:0 auto;background:#fff;color:#111;box-shadow:0 18px 40px -12px rgba(0,0,0,.5);font-family:Arial,Helvetica,sans-serif;font-size:12.5px;line-height:1.45}
+.invv-in{position:relative;padding:38px 46px 26px}
+.invv-in p{margin:0 0 14px}
+.invv-logo{text-align:right;font-weight:700;font-size:17px;color:#B08A1E}
+.invv-in h2{text-align:center;font-size:18px;margin:8px 0 18px;color:#111}
+.invv-k{display:inline-block;width:78px}
+.invv-t{width:100%;border-collapse:collapse;margin:6px 0 18px}
+.invv-t th,.invv-t td{border:1px solid #111;padding:10px 9px;vertical-align:middle}
+.invv-t th{background:#DCDCDC}.invv-t td.c{text-align:center}.invv-t td.r{text-align:right;white-space:nowrap}
+.invv-t th:nth-child(2),.invv-t td:nth-child(2){width:17%}.invv-t th:nth-child(3),.invv-t td:nth-child(3){width:22%}
+.invv-w{font-weight:700;font-size:13px}
+.invv-bank{display:grid;grid-template-columns:minmax(150px,40%) 1fr;gap:3px 10px}
+.invv-sig{display:flex;flex-direction:column;gap:2px;border:1.5px solid #21894F;padding:9px 12px;margin:6px 0 14px;max-width:330px;font-size:11.5px;color:#333}.invv-sig b{color:#16683F;font-size:12.5px}
+.invv-foot{text-align:center;font-size:10.5px;color:#6B7280;margin-top:26px}
+.invv-wm{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;transform:rotate(-35deg);color:#E6E6E6;text-align:center}
+.invv-wm b{font-size:clamp(34px,8vw,64px);letter-spacing:2px;white-space:nowrap}.invv-wm span{font-size:clamp(11px,2.2vw,17px);font-weight:700}
+.invv-wm.es{color:#D3EBD9}
+@media (max-width:560px){.invv-in{padding:24px 18px 18px}.invv-paper{font-size:11.5px}.invv-t th,.invv-t td{padding:7px 6px}.invv-bank{grid-template-columns:1fr}.invv-bank b{margin-bottom:4px}}
+</style></head><body>
 <title>MyAlternates Web</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -91,6 +118,195 @@ h1,h2,h3{margin:0;text-wrap:balance}
 .banner b{font-weight:600}
 .banner a{margin-left:auto;font-weight:600}
 
+/* ---------- Explore (investor) ---------- */
+.ex-wrap{display:flex;flex-direction:column;gap:20px;font-size:16px}
+.ex-tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.ex-tab{all:unset;cursor:pointer;display:flex;align-items:center;gap:10px;padding:14px 18px;font-weight:600;font-size:17px;color:var(--faint);border-bottom:3px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.ex-tab:hover{color:var(--ink)}
+.ex-tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--gold)}
+.ex-ico{width:34px;height:34px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.ex-ico svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ex-tab[aria-selected="true"] .ex-ico{background:#151B28!important;color:#F3D57A!important}
+.ex-asof{display:inline-flex;align-items:center;gap:7px;padding:6px 14px;border-radius:999px;background:var(--gold-soft);border:1px solid var(--gold-line);color:var(--gold-ink);font-size:14px;font-weight:500}
+.ex-asof b{font-weight:700}
+.ex-tab small{font-size:13px;font-weight:600;color:var(--faint);background:var(--line2);padding:2px 9px;border-radius:999px}
+.ex-tab:focus-visible{outline:2px solid var(--gold);outline-offset:-2px;border-radius:8px}
+.ex-body{display:grid;grid-template-columns:320px minmax(0,1fr);gap:24px;align-items:start}
+.ex-side{position:sticky;top:88px;display:flex;flex-direction:column;gap:20px;padding:22px}
+.ex-side .search{min-width:0;flex:none;height:50px}.ex-side .search input{font-size:16px}
+.ex-fh{display:flex;justify-content:space-between;align-items:center}.ex-fh b{font-size:17px}
+.ex-clear{all:unset;cursor:pointer;font-size:14.5px;font-weight:600;color:var(--down)}
+.ex-clear[disabled]{opacity:.35;cursor:default}
+.ex-f{display:flex;flex-direction:column;gap:9px}
+.ex-f > span{font-size:14px;font-weight:600;color:var(--muted)}
+.ex-seg{display:flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:12px;padding:4px;gap:3px;background:var(--surface-2)}
+.ex-seg button{all:unset;cursor:pointer;flex:1 1 auto;text-align:center;padding:9px 10px;border-radius:9px;font-size:14.5px;font-weight:500;color:var(--muted);white-space:nowrap}
+.ex-seg button:hover{color:var(--ink)}
+.ex-seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.08),inset 0 0 0 1px var(--gold-line)}
+.ex-seg button:focus-visible{outline:2px solid var(--gold)}
+.ex-sel{height:48px;border-radius:12px;border:1px solid var(--line);background:var(--surface);padding:0 14px;font:inherit;font-size:16px;color:var(--ink);width:100%}
+.ex-sel:focus{outline:none;border-color:var(--gold)}
+.ex-main{display:flex;flex-direction:column;gap:16px;min-width:0}
+.ex-intro{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center;padding:22px 24px;border-radius:18px;background:linear-gradient(110deg,#151B28 0%,#1E2636 60%,#3A3018 100%);color:#fff}
+.ex-intro h2{font-size:1.5rem;font-weight:600;margin:0;color:#F3D57A}
+.ex-intro p{margin:6px 0 0;font-size:16px;color:#C9CED8;max-width:60ch;line-height:1.55}
+.ex-facts{display:flex;gap:28px;flex-wrap:wrap}
+.ex-facts div{display:flex;flex-direction:column;gap:3px}
+.ex-facts span{font-size:12px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;color:#9AA3B2}
+.ex-facts b{font-size:17px;font-weight:600;color:#fff}
+.ex-subs{display:flex;gap:10px;flex-wrap:wrap}
+.ex-subs .chip{cursor:pointer;font:inherit;font-size:15px;height:42px;padding:0 18px}
+.ex-subs .chip[aria-pressed="true"]{background:#151B28;border-color:#151B28;color:#F3D57A}
+:root[data-theme="dark"] .ex-subs .chip[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#151B28}
+.ex-meta-row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:14.5px;color:var(--faint)}
+.ex-meta-row b{color:var(--ink)}
+.ex-note{font-size:15px;padding:12px 16px;border-radius:12px;background:var(--gold-soft);border:1px solid var(--gold-line);color:var(--muted)}.ex-note b{color:var(--ink)}
+.ex-list{display:flex;flex-direction:column;gap:12px}
+.ex-row{position:relative;overflow:hidden;display:grid;grid-template-columns:96px minmax(0,1fr) auto auto;gap:22px;align-items:center;padding:20px 22px;border-radius:18px;background:var(--surface);border:1px solid var(--line);transition:border-color .18s,box-shadow .18s}
+.ex-row.feat{border-color:var(--gold-line);background:linear-gradient(100deg,var(--acct1),var(--surface) 45%);box-shadow:0 10px 26px -20px rgba(212,175,55,.6)}
+.ex-ribbon{position:absolute;top:18px;left:-38px;width:150px;transform:rotate(-45deg);text-align:center;padding:5px 0;background:linear-gradient(90deg,#E6C65C,#D4AF37);color:#151B28;font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;box-shadow:0 3px 8px rgba(17,24,39,.22);z-index:1;pointer-events:none}
+.exd-pill.feat{background:linear-gradient(90deg,#E6C65C,#D4AF37);border-color:#D4AF37;color:#151B28;text-transform:uppercase;letter-spacing:.8px;font-size:12px}
+.ex-row:hover{border-color:var(--gold-line);box-shadow:0 14px 30px -20px rgba(17,24,39,.4)}
+.ex-mono{width:96px;height:84px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;flex-shrink:0;background:#fff;border:1px solid var(--line);box-shadow:0 1px 2px rgba(17,24,39,.05)}
+.ex-mono img{max-width:88%;max-height:76%;object-fit:contain;display:block}
+.ex-mono.wm b{font-size:15px;font-weight:700;color:#151B28;text-align:center;line-height:1.2;padding:0 5px;overflow-wrap:anywhere}
+.ex-mono.big.wm b{font-size:18px}
+.ex-mono em{font-style:normal;font-size:9.5px;font-weight:700;letter-spacing:.3px;color:#151B28;white-space:nowrap;max-width:66px;overflow:hidden;text-overflow:ellipsis}
+.ex-mono b{font-size:18px}
+.ex-mono.big{width:120px;height:104px;border-radius:20px;gap:5px}.ex-mono.big svg{width:42px;height:42px}.ex-mono.big em{font-size:12px;max-width:88px}
+.ex-info{min-width:0;display:flex;flex-direction:column;gap:8px}
+.ex-amc{font-size:14.5px;color:var(--faint);font-weight:500}
+.ex-nm{font-size:19px;font-weight:600;line-height:1.3;margin:0}
+.ex-link{all:unset;cursor:pointer}.ex-link:hover{color:#B08A1E;text-decoration:underline}.ex-link:focus-visible{outline:2px solid var(--gold);border-radius:4px}
+:root[data-theme="dark"] .ex-link:hover{color:#F3D57A}
+.ex-tags{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.ex-tag{font-size:13px;font-weight:600;padding:4px 10px;border-radius:7px;background:var(--gold-soft);color:var(--gold-ink);white-space:nowrap}
+.ex-tag.g{background:#151B28;color:#F3D57A}
+.ex-risk{font-size:13px;font-weight:600;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.ex-risk i{width:8px;height:8px;border-radius:50%;background:currentColor}
+.ex-risk.low{color:var(--up)}.ex-risk.mod{color:var(--amber)}.ex-risk.high{color:var(--down)}
+.ex-sub{display:flex;gap:20px;flex-wrap:wrap;font-size:14.5px;color:var(--faint)}.ex-sub b{color:var(--ink);font-weight:600}
+.ex-ret{display:flex;gap:8px}
+.ex-rt{min-width:86px;padding:10px 12px;border-radius:14px;background:var(--surface-2);border:1px solid var(--line2);display:flex;flex-direction:column;gap:4px}
+.ex-rt span{font-size:12px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;color:var(--faint)}
+.ex-rt b{display:flex;align-items:center;gap:4px;font-size:17px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--up);white-space:nowrap}
+.ex-rt b i{font-style:normal;font-size:10px;line-height:1}
+.ex-rt.neg b{color:var(--down)}.ex-rt.na b{color:var(--faint);font-weight:500}
+.ex-rt.on{background:var(--gold-soft);border-color:var(--gold-line)}.ex-rt.on span{color:var(--gold-ink)}
+.ex-act .btn{height:48px;font-size:16px;padding:0 22px;cursor:pointer;white-space:nowrap}
+.ex-empty{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;padding:48px 16px;color:var(--faint);border:1px dashed var(--line);border-radius:18px;font-size:16px}
+.ex-empty b{color:var(--ink);font-size:18px}.ex-empty .btn{margin-top:8px;cursor:pointer}
+.ex-disc{font-size:13.5px;color:var(--faint);line-height:1.65;margin:4px 0 0}
+@media (max-width:1240px){.ex-row{grid-template-columns:96px minmax(0,1fr) auto}.ex-act{grid-column:2/-1;display:flex;justify-content:flex-end}}
+@media (max-width:980px){.ex-body{grid-template-columns:minmax(0,1fr)}.ex-side{position:static}}
+@media (max-width:640px){.ex-row{grid-template-columns:72px minmax(0,1fr);gap:14px}.ex-mono{width:72px;height:64px}.ex-mono svg{width:24px;height:24px}.ex-mono em{font-size:8px;max-width:52px}.ex-ret{grid-column:1/-1}.ex-rt{flex:1;min-width:0;padding:8px 10px}.ex-rt b{font-size:15px}.ex-act{grid-column:1/-1}.ex-act .btn{flex:1}}
+
+/* scheme details page: MyAlternates navy + gold */
+.exd{--exd-navy:#151B28;display:flex;flex-direction:column;gap:22px;font-size:16px}
+:root[data-theme="dark"] .exd{--exd-navy:#6A7488}
+.exd-hero{border-radius:22px;padding:28px;color:#fff;display:flex;flex-direction:column;gap:18px;background:radial-gradient(600px 300px at 100% 0%,rgba(212,175,55,.28),transparent 60%),linear-gradient(120deg,#151B28,#1E2636);box-shadow:0 20px 40px -24px rgba(17,24,39,.6)}
+.exd-hero-top{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-start}
+.exd-id{display:flex;gap:18px;align-items:center;min-width:0}
+.exd-amc{font-size:15px;color:#C9CED8;font-weight:500}
+.exd-hero h2{font-size:clamp(24px,2.4vw,32px);font-weight:600;letter-spacing:-.3px;margin:4px 0 10px;color:#fff}
+.exd-tags{display:flex;gap:8px;flex-wrap:wrap}
+.exd-pill{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);color:#E5E7EB}
+.exd-pill.gold{background:#D4AF37;border-color:#D4AF37;color:#151B28}
+.exd-pill i{width:8px;height:8px;border-radius:50%;background:currentColor}
+.exd-pill.risk-low{color:#86EFAC}.exd-pill.risk-mod{color:#FCD34D}.exd-pill.risk-high{color:#FCA5A5}
+.exd-cta{display:flex;gap:10px;flex-wrap:wrap}
+.exd-cta .btn{height:50px;font-size:16px;padding:0 22px;display:inline-flex;align-items:center;gap:8px;cursor:pointer}
+.exd-ghost{background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.22)!important;color:#fff!important}
+.exd-ghost:hover{border-color:#D4AF37!important}
+.exd-asof{font-size:14px;color:#9AA3B2}.exd-asof b{color:#F3D57A}
+.exd-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.exd-stats div{padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);display:flex;flex-direction:column;gap:4px;min-width:0}
+.exd-stats span{font-size:12.5px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;color:#9AA3B2}
+.exd-stats b{font-size:19px;font-weight:600;color:#fff;overflow-wrap:anywhere}
+.exd-stats b.pos{color:#86EFAC}.exd-stats b.neg{color:#FCA5A5}
+.exd-nav{position:sticky;top:76px;z-index:6;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:6px;border-radius:14px;background:var(--surface);border:1px solid var(--line);box-shadow:0 8px 20px -16px rgba(17,24,39,.3)}
+.exd-nav button{all:unset;cursor:pointer;padding:11px 18px;border-radius:10px;font-weight:600;font-size:15.5px;color:var(--muted);white-space:nowrap}
+.exd-nav button:hover{background:var(--gold-soft);color:var(--gold-ink)}
+.exd-nav button:focus-visible{outline:2px solid var(--gold)}
+.exd-sec{display:flex;flex-direction:column;gap:16px;scroll-margin-top:150px}
+.exd-h{font-size:22px;font-weight:600;margin:6px 0 0;display:flex;align-items:center;gap:12px}
+.exd-h::before{content:"";width:5px;height:22px;border-radius:3px;background:linear-gradient(180deg,#E8C65A,#B8962E)}
+.exd-ch-r{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.exd-leg[hidden],.exd-v[hidden]{display:none!important}
+.exd-tog{display:flex;padding:4px;gap:3px;border-radius:12px;border:1px solid var(--line);background:var(--surface-2)}
+.exd-tog button{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:7px;padding:8px 16px;border-radius:9px;font-size:15px;font-weight:600;color:var(--muted)}
+.exd-tog button:hover{color:var(--ink)}
+.exd-tog button[aria-pressed="true"]{background:#151B28;color:#F3D57A}
+:root[data-theme="dark"] .exd-tog button[aria-pressed="true"]{background:var(--gold);color:#151B28}
+.exd-tog button:focus-visible{outline:2px solid var(--gold)}
+.exd-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.exd-card{gap:16px;padding:22px}
+.exd-card h4{font-size:18px;font-weight:600;margin:0}
+.exd-ch{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.exd-leg{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.exd-leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+.exd-leg b{color:var(--ink);margin-left:4px}
+.ex-chart{width:100%;height:auto;display:block}
+.exd-grid2 > .exd-card > .ex-chart{margin:auto 0}
+.ex-chart .gl{stroke:var(--line);stroke-width:1}
+.ex-chart .ax{fill:var(--faint);font-size:13px;font-family:var(--font)}
+.ex-chart .na{fill:var(--faint);font-size:14px;font-weight:600;font-family:var(--font)}
+.ex-chart .bv{fill:var(--ink);font-size:12.5px;font-weight:600;font-family:var(--font)}
+.ex-chart .sb{fill:#D4AF37}.ex-chart .bb{fill:var(--exd-navy)}
+.ex-chart .sl{fill:none;stroke:#D4AF37;stroke-width:3;stroke-linejoin:round}
+.ex-chart .bl{fill:none;stroke:var(--exd-navy);stroke-width:2.2;stroke-dasharray:6 5}
+.ex-chart .area{fill:rgba(212,175,55,.12)}
+.ex-chart .sd{fill:#D4AF37;stroke:var(--surface);stroke-width:2}.ex-chart .bd{fill:var(--exd-navy);stroke:var(--surface);stroke-width:2}
+.tbl-wrap{overflow-x:auto}
+.exd-tbl{width:100%;border-collapse:collapse;font-size:16px}
+.exd-tbl th{font-size:13.5px;font-weight:600;color:var(--gold-ink);background:var(--gold-soft);text-align:left;padding:11px 12px}
+.exd-tbl th:first-child{border-radius:10px 0 0 10px}.exd-tbl th:last-child{border-radius:0 10px 10px 0}
+.exd-tbl td{padding:12px;border-bottom:1px solid var(--line2);font-variant-numeric:tabular-nums}
+.exd-tbl tr:last-child td{border-bottom:none}
+.exd-tbl .r{text-align:right}.exd-tbl b{font-weight:600;color:var(--up)}.exd-tbl b.neg,.exd-tbl .neg{color:var(--down)}.exd-tbl .pos{color:var(--up)}
+.exd-fine{font-size:13.5px;color:var(--faint);margin:-4px 0 0}
+.exd-kv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.exd-kv div{padding:14px 16px;border-radius:14px;background:var(--surface-2);border:1px solid var(--line2);display:flex;flex-direction:column;gap:4px}
+.exd-kv span{font-size:13.5px;color:var(--faint);font-weight:600}.exd-kv b{font-size:20px;font-weight:600}
+.exd-hb{display:flex;flex-direction:column;gap:14px}
+.exd-hb-t{display:flex;justify-content:space-between;gap:12px;font-size:16px;margin-bottom:6px}.exd-hb-t b{font-variant-numeric:tabular-nums}
+.exd-hb-track{height:10px;border-radius:6px;background:var(--line2);overflow:hidden}
+.exd-hb-track i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,#E6C65C,#D4AF37)}
+.exd-rows{display:flex;flex-direction:column}
+.exd-rows div{display:flex;justify-content:space-between;gap:12px;padding:12px 4px;border-bottom:1px solid var(--line2);font-size:16px}
+.exd-rows div:nth-child(odd){background:var(--surface-2);border-radius:8px;padding-left:12px;padding-right:12px}
+.exd-rows div:last-child{border-bottom:none}.exd-rows span{color:var(--muted)}.exd-rows b{font-weight:600;text-align:right}
+.exd-donut-wrap{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+.exd-donut{width:190px;height:190px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.exd-donut > div{width:124px;height:124px;border-radius:50%;background:var(--surface);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.exd-donut b{font-size:24px;font-weight:700}.exd-donut span{font-size:13px;color:var(--faint);max-width:90px}
+.exd-legend{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;flex:1;min-width:180px}
+.exd-legend li{display:flex;align-items:center;gap:10px;font-size:16px}
+.exd-legend i{width:14px;height:14px;border-radius:4px;flex-shrink:0}.exd-legend span{flex:1;color:var(--muted)}.exd-legend b{font-variant-numeric:tabular-nums}
+.exd-fees{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.exd-fees div{padding:16px;border-radius:14px;background:var(--gold-soft);border:1px solid var(--gold-line);display:flex;flex-direction:column;gap:6px}
+.exd-fees span{font-size:13.5px;font-weight:600;color:var(--gold-ink)}.exd-fees b{font-size:16.5px;font-weight:600;line-height:1.4}
+.exd-p{margin:0;font-size:16px;line-height:1.7;color:var(--muted)}
+.exd-mgr{display:flex;gap:16px;align-items:center}
+.exd-av{width:64px;height:64px;border-radius:50%;background:#151B28;color:#F3D57A;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;flex-shrink:0}
+.exd-mgr div{display:flex;flex-direction:column;gap:3px}.exd-mgr b{font-size:18px}.exd-mgr span{font-size:14.5px;color:var(--faint)}
+.exd-house{display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap}
+.exd-house-st{display:flex;gap:12px}
+.exd-house-st div{padding:12px 16px;border-radius:14px;background:var(--surface-2);border:1px solid var(--line2);display:flex;flex-direction:column;gap:3px;min-width:130px}
+.exd-house-st span{font-size:13px;color:var(--faint);font-weight:600}.exd-house-st b{font-size:19px}
+.exd-more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.exd-mf{all:unset;cursor:pointer;display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--surface)}
+.exd-mf:hover{border-color:var(--gold-line);background:var(--gold-soft)}.exd-mf:focus-visible{outline:2px solid var(--gold)}
+.exd-mf .tile{width:40px;height:40px;font-size:11px}
+.exd-mf-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.exd-mf-t b{font-size:16px}.exd-mf-t small{font-size:14px;color:var(--faint)}
+.exd-mf > svg{color:var(--gold-ink);flex-shrink:0}
+.exd-band{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;padding:24px 28px;border-radius:20px;background:linear-gradient(110deg,#151B28,#2A2A20);color:#fff}
+.exd-band h3{font-size:20px;font-weight:600;margin:0;color:#F3D57A}.exd-band p{margin:6px 0 0;font-size:15.5px;color:#C9CED8}
+.exd-band .btn{height:50px;font-size:16px;padding:0 24px;display:inline-flex;align-items:center;gap:8px;cursor:pointer}
+@media (max-width:1200px){.exd-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.exd-fees{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){.exd-grid2,.exd-more{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.exd-hero{padding:20px}.exd-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.exd-fees,.exd-kv{grid-template-columns:minmax(0,1fr)}.exd-cta{width:100%}.exd-cta .btn{flex:1}.exd-nav{top:64px}}
+
 /* ---------- building blocks ---------- */
 .grid{display:grid;gap:clamp(14px, 1.4vw, 24px)}
 .g2{grid-template-columns:repeat(auto-fit,minmax(min(100%, 26rem),1fr))}
@@ -133,6 +349,8 @@ h1,h2,h3{margin:0;text-wrap:balance}
 .tabs.dark{background:var(--line2)}
 [data-pane][hidden]{display:none!important}
 .prodcard{display:flex;flex-direction:column;gap:12px;color:var(--ink)}
+.pc-vrow{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 10px;min-width:0}.pc-vrow > .num{white-space:nowrap}.pc-ret{font-size:.88rem;font-weight:600;white-space:nowrap;text-align:right}.prodcard{container-type:inline-size}.pc-head{display:flex;align-items:center;gap:12px}.pc-id{display:flex;align-items:center;gap:12px;flex:1;min-width:0}.pc-day2{display:none !important}@container (max-width: 330px){.pc-head .pc-day{display:none}.pc-day2{display:flex !important;align-items:flex-start !important;text-align:left !important;margin:-6px 0 0 0 !important}}.pc-name{flex:1;min-width:0}.pc-day{margin-left:auto;display:flex;flex-direction:column;align-items:flex-end;gap:3px;text-align:right;white-space:nowrap}.pc-day .num{font-size:.9rem;font-weight:600}.pc-day.up .num{color:#15803D}.pc-day.dn .num{color:#DC2626}.pc-asof{font-size:.72rem;color:var(--muted)}
+[data-theme="dark"] .pc-day.up .num{color:#4ADE80}[data-theme="dark"] .pc-day.dn .num{color:#F87171}
 a.card:hover,.prodcard:hover{transform:translateY(-2px);box-shadow:0 2px 4px rgba(17,24,39,.05),0 18px 36px -18px rgba(17,24,39,.22)}
 .qa{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .capgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -208,18 +426,25 @@ tr.click:hover td{background:var(--gold-soft)}
 .pfh-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
 .pfh-eyebrow{font-size:11.5px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#E8C65A}
 .pfh-date{font-size:12px;color:#C9CED8;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);padding:4px 10px;border-radius:999px}
-.pfh-val{font-size:clamp(2.4rem, 2.6vw + 1.2rem, 3.9rem);font-weight:700;letter-spacing:-1.5px;line-height:1;background:linear-gradient(180deg,#FFF3C4 0%,#E8C65A 55%,#B8962E 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pfh-val{font-size:clamp(2.2rem, 1.4vw + 1.4rem, 3rem);font-weight:600;letter-spacing:-.8px;line-height:1.05;font-variant-numeric:tabular-nums;color:#fff}
 .pfh-pill{font-size:12.5px;font-weight:600;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.10);color:#E5E7EB}
 .pfh-pill.up{background:rgba(74,222,128,.12);border-color:rgba(74,222,128,.28);color:#4ADE80}
 .pfh-pill span{font-weight:400;color:#A7F3C0}
-.pfh-main:not(:has(.capring-row)){justify-content:center;gap:20px}
-.pfh-day{display:inline-flex;align-self:flex-start;align-items:center;gap:14px;padding:14px 18px 14px 14px;border-radius:14px;background:linear-gradient(90deg,rgba(74,222,128,.16),rgba(74,222,128,.05));border:1px solid rgba(74,222,128,.35)}
-.pfh-day .ic{width:44px;height:44px;border-radius:10px;background:rgba(74,222,128,.20);color:#4ADE80;display:flex;align-items:center;justify-content:center}
-.pfh-day .l{font-size:11.5px;color:#A7F3C0;font-weight:500;letter-spacing:.3px}
-.pfh-day .v{font-size:clamp(1.3rem, .8vw + .9rem, 1.75rem);font-weight:700;color:#4ADE80;line-height:1.15}
-.pfh-day .pct{font-size:13px;font-weight:700;color:#0B0F17;background:#4ADE80;padding:4px 10px;border-radius:999px;margin-left:4px}
-.pfh-day.down{background:linear-gradient(90deg,rgba(248,113,113,.16),rgba(248,113,113,.05));border-color:rgba(248,113,113,.38)}
-.pfh-day.down .ic{background:rgba(248,113,113,.20);color:#F87171}.pfh-day.down .l{color:#FECACA}.pfh-day.down .v{color:#F87171}.pfh-day.down .pct{background:#F87171}
+.pfh-main:not(:has(.capring-row)){justify-content:center;gap:18px}
+.pfh-main:has(.pfh-stats){justify-content:flex-start}
+.pfh-vgrp{display:flex;flex-direction:column;gap:22px}
+.pfh-day{display:flex;flex-direction:column;gap:8px}.pfh-day .row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.pfh-day .pct{display:inline-flex;align-items:center;gap:4px;font-size:15px;font-weight:600;color:#4ADE80;background:rgba(74,222,128,.12);border:1px solid rgba(74,222,128,.25);padding:5px 11px;border-radius:6px;font-variant-numeric:tabular-nums}
+.pfh-day .v{font-size:clamp(1.4rem, .6vw + 1.05rem, 1.85rem);font-weight:600;color:#4ADE80;line-height:1.1;font-variant-numeric:tabular-nums}.pfh-day.down .v{color:#F87171}
+.pfh-day .l{font-size:12px;color:#9CA3AF;letter-spacing:.4px;text-transform:uppercase;font-weight:500}
+.pfh-day.down .pct{color:#F87171;background:rgba(248,113,113,.12);border-color:rgba(248,113,113,.28)}
+.pfh-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:auto;padding-top:18px;border-top:1px solid rgba(255,255,255,.08)}
+.pfh-stats > div{display:flex;flex-direction:column;gap:6px;padding:0 16px;border-left:1px solid rgba(255,255,255,.08);min-width:0}
+.pfh-stats > div:first-child{padding-left:0;border-left:0}
+.pfh-stats span{font-size:11.5px;color:#9CA3AF;letter-spacing:.3px;white-space:nowrap}
+.pfh-stats b{font-size:clamp(1rem, .4vw + .8rem, 1.2rem);font-weight:600;color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pfh-stats b em{font-style:normal;font-size:12px;font-weight:600;color:#4ADE80;margin-left:4px}
+.pfh-stats b.gain{color:#4ADE80}
 .pfh-spark{margin-top:auto}
 .pfh-cap{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:#9CA3AF;margin-bottom:6px}
 .pfh-cap b{color:#fff;font-weight:600}
@@ -586,7 +811,9 @@ table.da-tbl{min-width:980px}
 .da-pg.on{background:#D4AF37;color:#fff;font-weight:700}
 .da-nav{color:#B08A1E;font-weight:600;padding:0 8px}.da-nav[disabled]{color:var(--faint);opacity:.6;cursor:default}
 @media (max-width:760px){.da-f{grid-template-columns:minmax(0,1fr)}}
-.dh-head{justify-content:flex-end}
+.dh-head{justify-content:space-between;align-items:center}
+.dh-title h1{font-size:clamp(1.25rem, 1vw + .8rem, 1.75rem);font-weight:600;letter-spacing:-.2px}
+.dh-title p{margin:3px 0 0;font-size:.9rem;color:var(--faint)}
 .dhs{position:relative}
 .dhs-btn{display:flex;align-items:center;gap:14px;min-width:320px;height:64px;padding:0 16px 0 10px;border-radius:16px;border:1.5px solid var(--gold-line);background:linear-gradient(180deg,var(--surface),var(--gold-soft));box-shadow:0 1px 2px rgba(17,24,39,.05),0 10px 24px -16px rgba(122,95,14,.45);cursor:pointer;font:inherit;color:var(--ink);text-align:left;transition:border-color .15s, box-shadow .15s}
 .dhs-btn:hover,.dhs-btn[aria-expanded="true"]{border-color:#D4AF37;box-shadow:0 0 0 4px rgba(212,175,55,.16)}
@@ -605,6 +832,16 @@ table.da-tbl{min-width:980px}
 .dhs-menu .dhs-tx b{font-size:14.5px}
 .dhs-tick{color:#B08A1E}
 @media (max-width:640px){.dhs,.dhs-btn{width:100%;min-width:0}}
+.dh-head .dhs-btn{height:46px;min-width:320px;padding:0 14px 0 16px;gap:12px;border-radius:12px;border:1px solid var(--gold-line);background:var(--surface);box-shadow:0 1px 2px rgba(17,24,39,.04)}
+.dh-head .dhs-btn:hover,.dh-head .dhs-btn[aria-expanded="true"]{border-color:#D4AF37;box-shadow:0 0 0 3px rgba(212,175,55,.14)}
+.dh-head .dhs-btn .dhs-ic{width:auto;height:auto;border-radius:0;background:none;box-shadow:none;color:#C9A227}
+.dh-head .dhs-btn .dhs-ic svg{width:20px;height:20px}
+.dh-head .dhs-btn .dhs-tx small{display:none}
+.dh-head .dhs-btn .dhs-tx b{font-size:15px;font-weight:600}
+.dh-head .dhs-btn .dhs-chev{width:auto;height:auto;border:none;background:none;color:#B08A1E}
+.dh-head .dhs-btn .dhs-chev svg{width:16px;height:16px}
+@media (max-width:980px){.dh-head .dhs-btn{min-width:0}}
+@media (max-width:640px){.dh-head .dhs{width:auto}.dh-head .dhs-tx b{font-size:13px}}
 .dh-snap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .dh-snap-c{display:flex;flex-direction:column;gap:0;padding:22px 20px 18px;border-radius:16px;border:1px solid var(--line);background:var(--surface-2);box-shadow:0 2px 6px -2px rgba(17,24,39,.08)}
 .dh-snap-t{font-size:21px;font-weight:700;color:#C9A227;letter-spacing:-.2px}
@@ -949,10 +1186,25 @@ table.da-tbl{min-width:980px}
 .auth-mobile-head{display:none}
 @keyframes shake{0%,100%{transform:none}25%,75%{transform:translateX(-6px)}50%{transform:translateX(6px)}}
 
+/* collapsed menu = slim icon rail */
+.side{transition:width .2s}
+.brand-mini{display:none}
+.app.side-off .side{width:84px;padding:18px 12px 16px;align-items:stretch}
+.app.side-off .brand{padding:2px 0 16px;display:flex;justify-content:center;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:8px}
+.app.side-off .brand-full{display:none}
+.app.side-off .brand-mini{display:flex;flex-direction:column;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,#E8C65A,#C9A227);color:#151B28;font-weight:800;font-size:15px;line-height:.9;letter-spacing:-.3px}
+.app.side-off .brand-mini small{font-size:9px;font-weight:700;letter-spacing:0}
+.app.side-off .navlabel{font-size:0;height:1px;padding:0;margin:10px 12px;background:rgba(255,255,255,.10)}
+.app.side-off .navitem{justify-content:center;gap:0;padding:.7rem 0}
+.app.side-off .nv-l{display:none}
+.app.side-off .side .powered{display:none}
+.app.side-off .foot{padding:12px 0 0;align-items:center}
+.app.side-off .signout{width:46px;height:44px;font-size:0;gap:0;padding:0}
 /* ---------- responsive ---------- */
 @media (max-width:1180px){ .g-main{grid-template-columns:minmax(0,1fr)} }
 @media (max-width:1023px){
   .side{display:none}
+  .sidetog{display:none}
   .g-main{grid-template-columns:minmax(0,1fr)}
   .top{padding-block:12px}
   .top .crumb{display:none}
@@ -1001,14 +1253,15 @@ table.da-tbl{min-width:980px}
   .acct-chev{margin-left:auto}
   /* hero tiles: tighter, values never squeeze the labels */
   .pfh{padding:18px;border-radius:18px;gap:16px}
-  .pfh-val{font-size:2.1rem}
+  .pfh-val{font-size:2rem}
   .pfh-tile{padding:12px;gap:10px}
   .pfh-tile .ic{width:34px;height:34px;border-radius:10px}
   .pfh-tile b{font-size:1.05rem}
   .pfh-tile .l,.pfh-tile.cap .l{font-size:13.5px}
   .pfh-tile .s,.pfh-tile.cap .s{font-size:12px}
-  .pfh-day{padding:12px;gap:10px}
-  .pfh-day .v{font-size:1.2rem}
+  .pfh-day .v{font-size:1.3rem}
+  .pfh-stats > div{padding:0 10px}
+  .pfh-stats b{font-size:.95rem}
   .capring-row{gap:12px;padding:12px}
   /* no sideways scrolling */
   .main,.content{min-width:0;max-width:100vw;overflow-x:clip}
@@ -1061,6 +1314,8 @@ const pct = v => (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(2) + '%';
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const ring = items => { let c = 0; return 'conic-gradient(' + items.map(x => { const a = c; c += x.v; return x.color + ' ' + a.toFixed(2) + '% ' + c.toFixed(2) + '%'; }).join(', ') + ')'; };
 const I = {
+  menu: '<path d="M4 7h16M4 12h16M4 17h10"/>',
+  x: '<path d="M6 6l12 12M18 6L6 18"/>',
   eye: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
   upload: '<path d="M12 16V4"/><path d="M7 9l5-5 5 5"/><path d="M5 20h14"/>',
   rupee: '<path d="M6 4h12M6 9h12"/><path d="M9 4c4.5 0 6 2 6 5s-2.5 5-6 5H7l8 7"/>',
@@ -1195,7 +1450,7 @@ const APP_MODE = 'combined' === 'internal' ? 'internal' : 'combined';
 const INTERNAL = APP_MODE === 'internal';
 const S = { role: null, viewingAs: null, account: 'self', loginRole: INTERNAL ? 'distributor' : 'investor', method: INTERNAL ? 'email' : 'mobile', dest: '' };
 function portalBadge(){ return INTERNAL ? '' : `<div class="role" role="tablist" aria-label="I am an"><button type="button" role="tab" data-role="investor" aria-selected="${S.loginRole === 'investor'}">Investor</button><button type="button" role="tab" data-role="distributor" aria-selected="${S.loginRole === 'distributor'}">Distributor</button></div>`; }
-const INV_ROUTES = ['profile', 'announcements', 'holdings', 'home', 'pms', 'pms-scheme', 'mf', 'mf-scheme', 'sif', 'sif-scheme', 'aif', 'aif-scheme', 'gift', 'gift-scheme', 'txns', 'requests', 'family'];
+const INV_ROUTES = ['profile', 'announcements', 'holdings', 'explore', 'explore-scheme', 'home', 'pms', 'pms-scheme', 'mf', 'mf-scheme', 'sif', 'sif-scheme', 'aif', 'aif-scheme', 'gift', 'gift-scheme', 'txns', 'requests', 'family'];
 const DIST_ROUTES = ['d-home', 'd-investors', 'd-activities', 'd-requests', 'd-earnings', 'd-birthdays'];
 function route(){ return (location.hash || '#login').slice(1); }
 function go(r){ if (location.hash.slice(1) === r) render(); else location.hash = r; }
@@ -1341,8 +1596,9 @@ function pfHero(o){
   return `<section class="pfh"><span class="pfh-r1"></span><span class="pfh-r2"></span>
     <div class="pfh-main">
       <div class="pfh-top"><span class="pfh-eyebrow">${o.label}</span>${asOf(o.asOn, true)}</div>
-      <div class="pfh-val num">${o.value}</div>
-      <div class="pfh-day${o.down ? ' down' : ''}"><span class="ic">${svg(o.down ? 'arrowdown' : 'arrowup', 18, 2.4)}</span><div><div class="l">Day change</div><div class="v num">${o.down ? '−' : '+'}${o.dayAmt}</div></div><span class="pct num">${o.down ? '▼' : '▲'} ${o.dayPct}</span></div>
+      <div class="pfh-vgrp"><div class="pfh-val num">${o.value}</div>
+      <div class="pfh-day${o.down ? ' down' : ''}"><span class="l">Day change</span><div class="row"><span class="v num">${o.down ? '−' : '+'}${o.dayAmt}</span><span class="pct num">${o.down ? '▼' : '▲'} ${o.dayPct}</span></div></div></div>
+      ${o.side ? `<div class="pfh-stats"><div><span>Net investment</span><b class="num">${o.net}</b></div><div><span>Unrealised gain</span><b class="num gain">${o.gain}</b></div><div><span>XIRR</span><b class="num">${o.xirr}</b></div></div>` : ''}
     </div>
     <div class="pfh-side">
       ${o.side ? o.side : `<div class="pfh-tiles">
@@ -1389,10 +1645,9 @@ function spark(vals, w = 520, h = 70){
 }
 function prodCards(list, base, baseLbl){
   return `<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%, 14rem),1fr))">${list.map(p => { const gift = p.k === 'gift', share = p.cap ? p.cap.pct : p.value / base * 100;
-    return `<a href="#${p.route}" class="card prodcard"><div style="display:flex;align-items:center;gap:12px"><span class="tile" style="background:${p.bg};color:${p.fg};width:46px;height:46px;border-radius:14px">${p.abbr}</span><div style="flex:1;min-width:0"><b style="font-size:1.05rem">${p.name}</b><div class="muted" style="font-size:.8rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${p.sub}</div></div></div>
-    <div class="num" style="font-size:1.5rem;font-weight:600;letter-spacing:-.4px">${gift ? usd(p.value / FX) : cr(p.value)}</div>
-    <div style="display:flex;align-items:center;gap:10px"><div class="bar" style="flex:1"><span style="width:${share.toFixed(1)}%;background:${p.color}"></span></div><span class="muted" style="font-size:.8rem;white-space:nowrap">${p.cap ? share + '% called' : share.toFixed(1) + '%' + (baseLbl ? ' of ' + baseLbl : '')}</span></div>
-    <span class="${p.retCls}" style="font-size:.78rem;font-weight:600;align-self:flex-start">${p.ret}</span></a>`; }).join('')}</div>`;
+    return `<a href="#${p.route}" class="card prodcard"><div class="pc-head"><div class="pc-id"><span class="tile" style="background:${p.bg};color:${p.fg};width:46px;height:46px;border-radius:14px">${p.abbr}</span><div class="pc-name"><b style="font-size:1.05rem">${p.name}</b><div class="muted" style="font-size:.8rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${p.sub.replace(' · Invested ', '<br>Net invested ').replace(' · ', '<br>')}</div></div></div>${!p.cap && p.day != null ? `<div class="pc-day ${p.day < 0 ? 'dn' : 'up'}"><span class="num">${p.day < 0 ? '▼ −' : '▲ +'}${Math.abs(p.day) >= 1e5 ? '₹' + (Math.abs(p.day) / 1e5).toFixed(2) + ' L' : inr(Math.abs(p.day))} (${(Math.abs(p.day) / (p.value - p.day) * 100).toFixed(2)}%)</span><span class="pc-asof">1D · as on 07 Jun 2026</span></div>` : ''}</div>
+    <div class="pc-vrow"><div class="num" style="font-size:1.5rem;font-weight:600;letter-spacing:-.4px">${gift ? usd(p.value / FX) : cr(p.value)}</div><span class="pc-ret ${p.retCls}">${p.ret}</span></div>${!p.cap && p.day != null ? `<div class="pc-day pc-day2 ${p.day < 0 ? 'dn' : 'up'}"><span class="num">${p.day < 0 ? '▼ −' : '▲ +'}${Math.abs(p.day) >= 1e5 ? '₹' + (Math.abs(p.day) / 1e5).toFixed(2) + ' L' : inr(Math.abs(p.day))} (${(Math.abs(p.day) / (p.value - p.day) * 100).toFixed(2)}%)</span><span class="pc-asof">1D · as on 07 Jun 2026</span></div>` : ''}
+    <div style="display:flex;align-items:center;gap:10px"><div class="bar" style="flex:1"><span style="width:${share.toFixed(1)}%;background:${p.color}"></span></div><span class="muted" style="font-size:.8rem;white-space:nowrap">${p.cap ? share + '% called' : share.toFixed(1) + '%' + (baseLbl ? ' of ' + baseLbl : '')}</span></div></a>`; }).join('')}</div>`;
 }
 const quickActions = () => `<section class="card" style="padding:12px"><div class="qa" aria-label="Quick actions" style="grid-template-columns:repeat(3,minmax(0,1fr))">
     <a href="#txns"><span class="ic">${svg('swap', 18)}</span>Transactions</a>
@@ -1945,7 +2200,7 @@ V['d-home'] = () => {
   const acts = actL.map(a2 => `<div class="bd-act"><span class="bd-av">${a2.name[0]}</span><div class="grow"><b>${esc(a2.name)} <small>(${esc(a2.code)})</small></b><div>${a2.type} • ${a2.prod} • ${esc(a2.amc)} - ${esc(a2.scheme)}</div></div><div class="r"><b class="num">${a2.amt}</b><div>${a2.date}</div></div></div>`).join('') || `<div class="dh-empty">No ${VNAME} activity yet.</div>`;
   const top = [...D_INVESTORS].filter(v => v.prods.some(x => VP.includes(x))).sort((x, y) => y.cur - x.cur).slice(0, 5).map(v => `<button type="button" class="bd-act bd-actbtn" data-view-investor="${esc(v.name)}"><span class="bd-av">${v.name[0]}</span><div class="grow"><b>${esc(v.name)}</b><div>${v.mob}</div><div>${v.mail}</div></div><div class="r"><b class="num up-t">${cr(v.cur)}</b><div>AUM</div></div></button>`).join('') || `<div class="dh-empty">No ${VNAME} investors yet.</div>`;
   return `<div class="bd">
-    <div class="bd-head dh-head">${dhSelect(view)}</div>
+    <div class="bd-head dh-head"><div class="dh-title"><h1>Dashboard Overview</h1><p>${INTERNAL ? 'MyAlternates · Internal team' : 'Sthree Events &amp; Marketing · Distributor'}</p></div>${dhSelect(view)}</div>
     ${view === 'aif' ? aif : view === 'gift' ? gift : dom}
     ${bdayCard()}
     <div class="bd-two wide">
@@ -2025,8 +2280,8 @@ V['d-requests'] = () => requestsView('Manage purchases, redemptions and SIPs for
 
 // ---------- distributor earnings (sample figures) ----------
 const BRK_LOGIN = { mobile: '+91 98410 56721', email: 'slakshmi@sthreeevents.in' };
-const BRK_DIST = { name: 'Sthree Events & Marketing', arn: 'ARN-145827', gstin: '33ABCFS4821F1Z5', pan: 'ABCFS4821Q', bank: 'HDFC Bank · A/c 50100234564521 · IFSC HDFC0001212', aadhaar: '5823 7461 4821', signer: 'S. Lakshmi (Proprietor)' };
-const BRK_TO = { name: 'MyAlternates Financial Services Pvt Ltd', gstin: '33AACCM5728K1ZX', place: 'Tamil Nadu (same state: CGST + SGST)' };
+const BRK_DIST = { name: 'Sthree Events & Marketing', code: 'MYAD1021', addr: ['No. 14, 2nd Cross Street, Kasturba Nagar,', 'Adyar, Chennai - 600020'], bankName: 'HDFC BANK', acNo: '50100234564521', ifsc: 'HDFC0001212', arn: 'ARN-145827', gstin: '33ABCFS4821F1Z5', pan: 'ABCFS4821F', bank: 'HDFC Bank · A/c 50100234564521 · IFSC HDFC0001212', aadhaar: '5823 7461 4821', signer: 'S. Lakshmi (Proprietor)' };
+const BRK_TO = { name: 'MyAlternates Financial Services Pvt Ltd', gstin: '33AAJCP2335B1ZX', place: 'Tamil Nadu (same state: CGST + SGST)' };
 const BRK_TYPES = { m: ['Monthly', '#EFF6FF', '#1E3A8A'], q: ['Quarterly', '#F5F3FF', '#5B21B6'], o: ['One-time', '#FFF7ED', '#9A3412'] };
 // st: ready (uploaded, invoice not signed) · signed (e-signed, payment processing) · paid
 const BRK = [
@@ -2067,7 +2322,7 @@ function brkSave(st){ try { localStorage.setItem('mya-brk-signed', JSON.stringif
 const brkNeeds = b => b.st === 'await' || b.st === 'rej';
 function brkItem(b){ const x = brkState()[b.id]; return x && brkNeeds(b) ? Object.assign({}, b, { st: 'ops', method: x.method, via: x.via, signed: x.signed, inv: x.inv, gst: x.gst, idate: x.idate, ref: x.ref, file: x.file, resub: b.st === 'rej' }) : b; }
 function brkList(){ return BRK.map(brkItem); }
-const brkTax = g => { g = Math.round(g); const gst = Math.round(g * 0.18), tds = Math.round(g * 0.02), cgst = Math.round(gst / 2); return { gst, cgst, sgst: gst - cgst, tds, total: g + gst, net: g + gst - tds }; };
+const brkTax = g => { g = Math.round(g); const x = gstSplit(BRK_DIST.gstin, g * 0.18), tds = Math.round(g * 0.02); return { gst: x.gst, cgst: x.cgst, sgst: x.sgst, igst: x.igst, tds, total: g + x.gst, net: g + x.gst - tds }; };
 const inr2 = n => '₹' + Math.round(Number(n) || 0).toLocaleString('en-IN');
 // Deterministic break-up lines for a statement (sum = gross)
 function brkLines(b){
@@ -2166,7 +2421,7 @@ V['d-earnings'] = () => {
       <div class="brk-hacts">${act1}<button type="button" class="btn ghost brk-btn dk" onclick="${xl}">${svg('xls', 15, 1.8)}Download break-up</button><button type="button" class="btn ghost brk-btn dk" onclick="brkTab('stmt')">History</button></div>
       ${others}`;
     })()}</section>
-    <div class="brk-stats">${[['PMS', 'PMS brokerage', 'Trail · paid monthly'], ['MF', 'Mutual fund brokerage', 'Trail · paid monthly'], ['SIF', 'SIF brokerage', 'Trail · paid monthly'], ['AIF', 'AIF brokerage', 'Trail + upfront · paid quarterly'], ['GIFT IFSC', 'GIFT IFSC brokerage', 'No investments yet']].map(([k, l, n]) => `<div class="stat brk-stat brk-p-${k.split(' ')[0].toLowerCase()}"><div class="l"><span class="brk-plbl"><i></i>${l}</span></div><div class="v num">${inr2(byP[k] || 0)}</div><div class="muted" style="font-size:12px">${n}</div></div>`).join('')}</div></div>
+    <div class="brk-stats">${[['PMS', 'PMS brokerage', 'Trail · paid monthly'], ['MF', 'Mutual fund brokerage', 'Trail · paid monthly'], ['SIF', 'SIF brokerage', 'Trail · paid monthly'], ['AIF', 'AIF brokerage', 'Trail + upfront · paid quarterly'], ['GIFT IFSC', 'GIFT IFSC brokerage', 'No investments yet']].map(([k, l, n]) => `<div class="stat brk-stat brk-p-${k.split(' ')[0].toLowerCase()}"><div class="l"><span class="brk-plbl"><i></i>${l}</span></div><div class="v num">${inr2(byP[k] || 0)}</div></div>`).join('')}</div></div>
     <section class="card pf-card"><div class="card-h"><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap"><h2>By investor</h2><span class="brk-perchip">${svg('cal', 13, 2)}${P[1]}</span></div><span class="side-note">${inv.length} investor${inv.length === 1 ? '' : 's'} · ${inr2(g)} brokerage · investor names are sample</span></div>
       ${brkInvTable(inv.slice(0, 5))}
       <div class="brk-more"><span class="muted" style="font-size:12.5px">Showing ${Math.min(5, inv.length)} of ${inv.length}</span><button type="button" class="btn ghost brk-btn" onclick="brkInvAll()">View full list</button></div></section>`;
@@ -2180,7 +2435,7 @@ V['d-earnings'] = () => {
   const invs = `<section class="card pf-card"><div class="card-h"><h2>Invoices submitted</h2><span class="side-note">e-Signed or uploaded by you · verification and payment status</span></div>
       <div class="tblwrap"><table class="brk-tbl"><thead><tr><th>Invoice no.</th><th class="hide-sm">Statement</th><th class="hide-sm">Submitted</th><th class="r hide-sm">Before tax</th><th class="r hide-sm">GST</th><th class="r">Total</th><th class="c">Status</th><th class="r">Invoice</th></tr></thead><tbody>
       ${signedL.map(b => { const x = brkTax(b.gross); return `<tr><td><b class="num">${b.inv}</b><div class="muted" style="font-size:11.5px">${b.method === 'upload' ? 'Uploaded by you' : 'e-Signed with OTP'}</div></td><td class="hide-sm">${b.title}<div class="muted" style="font-size:12px">${b.id}</div></td><td class="hide-sm muted">${b.signed}</td><td class="r hide-sm num">${inr2(b.gross)}</td><td class="r hide-sm num">${inr2(x.gst)}</td><td class="r num"><b>${inr2(x.total)}</b></td>
-        <td class="brk-stcell">${brkStatus(b)}</td><td class="r"><button type="button" class="btn ghost brk-btn" onclick="brkView('${b.id}')" title="Opens the invoice PDF in a new tab">${svg('eye', 16, 1.8)}View</button><button type="button" class="btn ghost brk-btn" onclick="brkPdf('${b.id}')" aria-label="Download invoice PDF">${DL_IC}</button></td></tr>`; }).join('')}
+        <td class="brk-stcell">${brkStatus(b)}</td><td class="r"><button type="button" class="btn ghost brk-btn" onclick="brkView('${b.id}')" title="View the invoice">${svg('eye', 16, 1.8)}View</button><button type="button" class="btn ghost brk-btn" onclick="brkPdf('${b.id}')" aria-label="Download invoice PDF">${DL_IC}</button></td></tr>`; }).join('')}
       </tbody></table></div></section>`;
 
   return `<div class="brk" data-earn><div class="brk-head">${tabsH}<span class="muted" style="font-size:12.5px">Values as of 25 Nov 2026</span></div>${tab === 'dash' ? pend + brkSince() : perH + (tab === 'fees' ? fees : tab === 'stmt' ? stmt : invs)}</div>`;
@@ -2374,22 +2629,149 @@ function brkExcelIds(ids){ const L = brkList().filter(b => ids.split(',').includ
 function brkExcelAll(){ const SEL = brkSel(), list = SEL.list;
   if (!list.length){ toast('No statements in this period'); return; }
   brkSaveBlob('Brokerage-Breakup-' + SEL.label.replace(/[^A-Za-z0-9]+/g, '-') + '.xlsx', xlsx(brkSheets(list)), 'Break-up Excel downloaded · ' + SEL.label); }
-function brkPdfLines(b){
-  const t = brkTax(b.gross), c = v => v.replace(/₹/g, 'INR '), draft = brkNeeds(b);
-  return [(draft ? 'DRAFT TAX INVOICE - ' : 'TAX INVOICE - ') + (draft ? 'invoice no. to be entered at e-sign' : b.inv), BRK_DIST.name + ' | ' + BRK_DIST.arn + ' | GSTIN ' + (b.gst || BRK_DIST.gstin).replace(/•/g, 'X'), 'Bill to: ' + BRK_TO.name + ' | GSTIN ' + BRK_TO.gstin.replace(/•/g, 'X'), '',
-    'Distribution brokerage: ' + b.title, 'Statement ' + b.id + ' | Period ' + b.period, '',
-    'Taxable value: ' + c(inr2(b.gross)), 'CGST 9%: ' + c(inr2(t.cgst)), 'SGST 9%: ' + c(inr2(t.sgst)), 'Invoice total: ' + c(inr2(t.total)), '',
-    'Payment to: ' + BRK_DIST.bank.replace(/•/g, 'X'), '',
-    draft ? 'Signature: pending e-sign' : b.method === 'upload' ? 'Invoice uploaded by the distributor' + (b.file ? ' (' + b.file + ')' : '') : 'e-Signed by ' + BRK_DIST.signer + ' with OTP on registered ' + (b.via || 'mobile'), draft ? '' : 'Submitted on ' + b.signed + (b.ref ? ' | eSign ref ' + b.ref : ''), '', 'Sample invoice generated by the MyAlternates demo.'];
+
+// ---------- tax invoice PDF: same layout as the MyAlternates partner invoice ----------
+// GST rule: distributor GSTIN starting with 33 (Tamil Nadu, same state as MyAlternates) -> CGST 9% + SGST 9%; any other state -> IGST 18%.
+const INV_TO = { name: 'Myalternates Financial Services Private Limited', addr: ['1B, 2nd Floor, Wellingdon Estates,', 'Ethiraj Salai, Egmore', 'Chennai - 600 008.'], gstin: '33AAJCP2335B1ZX', place: 'TAMIL NADU' };
+function gstSplit(gstin, gst){
+  const g = Math.round(gst || 0);
+  if (!gstin) return { igst: 0, cgst: 0, sgst: 0, gst: 0, intra: false };
+  if (String(gstin).startsWith('33')){ const c = Math.round(g / 2); return { igst: 0, cgst: c, sgst: g - c, gst: g, intra: true }; }
+  return { igst: g, cgst: 0, sgst: 0, gst: g, intra: false };
+}
+function inrWords(n){
+  n = Math.round(Math.abs(n || 0)); if (!n) return 'ZERO RUPEES ONLY';
+  const a = ['', 'ONE', 'TWO', 'THREE', 'FOUR', 'FIVE', 'SIX', 'SEVEN', 'EIGHT', 'NINE', 'TEN', 'ELEVEN', 'TWELVE', 'THIRTEEN', 'FOURTEEN', 'FIFTEEN', 'SIXTEEN', 'SEVENTEEN', 'EIGHTEEN', 'NINETEEN'];
+  const t = ['', '', 'TWENTY', 'THIRTY', 'FORTY', 'FIFTY', 'SIXTY', 'SEVENTY', 'EIGHTY', 'NINETY'];
+  const two = x => x < 20 ? a[x] : t[Math.floor(x / 10)] + (x % 10 ? ' ' + a[x % 10] : '');
+  const three = x => [x >= 100 ? a[Math.floor(x / 100)] + ' HUNDRED' : '', x % 100 ? two(x % 100) : ''].filter(Boolean).join(' ');
+  const words = x => { const out = [], cr = Math.floor(x / 1e7); x %= 1e7; const lk = Math.floor(x / 1e5); x %= 1e5; const th = Math.floor(x / 1e3); x %= 1e3;
+    if (cr) out.push(words(cr) + ' CRORE'); if (lk) out.push(two(lk) + ' LAKH'); if (th) out.push(two(th) + ' THOUSAND'); if (x) out.push(three(x)); return out.join(' '); };
+  return words(n) + ' RUPEES ONLY';
+}
+const INV_MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+function invPeriod(pl){ const m = String(pl).match(/^([A-Za-z]{3})[a-z]* (\d{4})$/); return m ? m[1] + '-' + m[2] : String(pl).replace(/\s*[–-]\s*/g, '-'); }
+function invDate(s){ const m = String(s || '').match(/(\d{1,2}) ([A-Za-z]{3})[a-z]* (\d{4})/); if (m) return m[1].padStart(2, '0') + '-' + m[2] + '-' + m[3]; const d = new Date(); return String(d.getDate()).padStart(2, '0') + '-' + INV_MON[d.getMonth()] + '-' + d.getFullYear(); }
+// o = { ref, date, period, monthly, from: { name, code, addr: [..], pan, gstin }, amt, gst, bank: { acName, bank, acNo, ifsc }, state: 'draft'|'esign'|'upload', sign: { by, on, via, ref }, file }
+function invPdf(o){
+  const HV = [278,278,355,556,556,889,667,191,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,278,278,584,584,584,556,1015,667,667,722,722,667,611,778,722,278,500,667,556,833,722,778,667,778,722,667,611,722,667,944,667,667,611,278,278,278,469,556,333,556,556,500,556,556,278,556,556,222,222,500,222,833,556,556,556,556,333,500,278,556,500,722,500,500,500,334,260,334,584];
+  const HB = [278,333,474,556,556,889,722,238,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,333,333,584,584,584,611,975,722,722,722,722,667,611,778,722,278,556,722,611,833,722,778,667,778,722,667,611,722,667,944,667,667,611,333,278,333,584,556,333,556,611,556,611,556,333,611,611,278,278,556,278,889,611,611,611,611,389,556,333,611,556,778,556,556,500,389,280,389,584];
+  const clean = s => String(s == null ? '' : s).replace(/[–—]/g, '-').replace(/₹/g, 'Rs. ').replace(/[^\x20-\x7E]/g, '');
+  const wid = (s, b, sz) => [...clean(s)].reduce((a, ch) => a + ((b ? HB : HV)[ch.charCodeAt(0) - 32] || 556), 0) * sz / 1000;
+  const pe = s => clean(s).replace(/[\\()]/g, m => '\\' + m);
+  const rs = n => 'Rs. ' + (Math.round(n) ? Math.round(n).toLocaleString('en-IN') : '00');
+  let c = '';
+  const Y = t => (842 - t).toFixed(2);
+  const T = (x, t, s, sz = 9.5, b = false, al = 'l', col = '0 0 0') => { const w = wid(s, b, sz), xx = al === 'r' ? x - w : al === 'c' ? x - w / 2 : x; c += `${col} rg BT /${b ? 'F2' : 'F1'} ${sz} Tf ${xx.toFixed(2)} ${Y(t)} Td (${pe(s)}) Tj ET\n`; };
+  const wrap = (s, max, b, sz) => { const out = []; let cur = ''; clean(s).split(' ').forEach(w => { const nx = cur ? cur + ' ' + w : w; if (wid(nx, b, sz) > max && cur){ out.push(cur); cur = w; } else cur = nx; }); if (cur) out.push(cur); return out; };
+  const box = (x, t, w, h, fill) => { c += (fill ? `${fill} rg ${x} ${Y(t + h)} ${w} ${h} re f\n` : '') + `0 0 0 RG 0.8 w ${x} ${Y(t + h)} ${w} ${h} re S\n`; };
+  const signed = o.state === 'esign';
+  // watermark first, so the invoice prints over it
+  if (o.state !== 'upload'){
+    const big = signed ? 'DIGITALLY E-SIGNED' : 'DRAFT - NOT SIGNED', col = signed ? '0.84 0.93 0.86' : '0.9 0.9 0.9', sz = signed ? 58 : 52;
+    c += `q ${col} rg BT /F2 ${sz} Tf 0.8192 0.5736 -0.5736 0.8192 297 405 Tm ${(-wid(big, true, sz) / 2).toFixed(2)} 0 Td (${big}) Tj ET Q\n`;
+    if (signed){ const sm = 'Signed by ' + clean(o.sign.by) + ' on ' + clean(o.sign.on); c += `q ${col} rg BT /F2 15 Tf 0.8192 0.5736 -0.5736 0.8192 297 405 Tm ${(-wid(sm, true, 15) / 2).toFixed(2)} -30 Td (${pe(sm)}) Tj ET Q\n`; }
+  }
+  const L = 57, R = 538;
+  T(R, 52, 'MyAlternates', 13, true, 'r', '0.69 0.54 0.12');
+  T(297, 84, o.from.gstin ? 'TAX INVOICE' : 'INVOICE', 14, true, 'c');
+  let y = 108; T(L, y, 'Ref. No: ' + o.ref, 9); T(L, y += 13, 'Date: ' + o.date, 9);
+  y += 20; T(L, y, 'From,', 9);
+  const nm = clean(o.from.name), pc = '  (Partner Code: ' + o.from.code + ')'; T(L, y += 13, nm + pc, 9, true);
+  o.from.addr.forEach(l => wrap(l, R - L, false, 9).forEach(w => T(L, y += 12, w, 9)));
+  if (o.from.pan){ T(L, y += 12, 'PAN No', 9, true); T(L + 70, y, ': ' + o.from.pan, 9, true); }
+  T(L, y += 12, 'GST No', 9, true); T(L + 70, y, ': ' + (o.from.gstin || 'Not registered under GST'), 9, true);
+  y += 20; T(L, y, 'To,', 9); T(L, y += 13, INV_TO.name, 9, true); INV_TO.addr.forEach(l => T(L, y += 12, l, 9));
+  T(L, y += 12, 'GSTIN NO: ' + INV_TO.gstin, 9, true); T(L, y += 12, 'Place of Supply : ' + INV_TO.place, 9, true);
+  // particulars table
+  const tx = gstSplit(o.from.gstin, o.gst), total = Math.round(o.amt) + tx.gst, cx = [L, 327, 412, R];
+  y += 18; const part = (o.monthly ? 'COMMISSION PAYOUT FOR THE MONTH OF : ' : 'COMMISSION PAYOUT FOR THE PERIOD OF : ') + o.period;
+  const pl = wrap(part, cx[1] - cx[0] - 14, true, 9.5), rowsT = [
+    [pl, '997153', rs(o.amt), true, Math.max(32, 14 + pl.length * 12)],
+    [['IGST @ 18%'], '', rs(tx.igst), false, 32], [['SGST @ 9%'], '', rs(tx.sgst), false, 32], [['CGST @ 9%'], '', rs(tx.cgst), false, 32],
+    [['Total'], '', 'Rs. ' + total.toLocaleString('en-IN'), true, 32]];
+  box(cx[0], y, cx[1] - cx[0], 30, '0.86 0.86 0.86'); box(cx[1], y, cx[2] - cx[1], 30, '0.86 0.86 0.86'); box(cx[2], y, cx[3] - cx[2], 30, '0.86 0.86 0.86');
+  T((cx[0] + cx[1]) / 2, y + 18.5, 'Particulars', 9.5, true, 'c'); T((cx[1] + cx[2]) / 2, y + 18.5, 'SAC CODE', 9.5, true, 'c'); T((cx[2] + cx[3]) / 2, y + 18.5, 'Amount', 9.5, true, 'c');
+  y += 30;
+  rowsT.forEach(([ls, sac, amt, b, h]) => {
+    box(cx[0], y, cx[1] - cx[0], h); box(cx[1], y, cx[2] - cx[1], h); box(cx[2], y, cx[3] - cx[2], h);
+    const top = y + h / 2 - (ls.length - 1) * 6 + 3.5;
+    ls.forEach((l, i) => T(cx[0] + 7, top + i * 12, l, 9.5, b)); if (sac) T((cx[1] + cx[2]) / 2, top, sac, 9.5, true, 'c'); T(cx[3] - 7, top, amt, 9.5, b, 'r');
+    y += h;
+  });
+  y += 24; wrap('Amount Chargeable (in words) : ' + inrWords(total), R - L, true, 10).forEach((l, i) => T(L, y += i ? 12 : 0, l, 10, true));
+  if (tx.gst) wrap('Tax Amount (in words) : ' + inrWords(tx.gst), R - L, true, 10).forEach(l => T(L, y += 12, l, 10, true));
+  y += 26; T(L, y, 'Bank Details:-', 9, true);
+  [['Beneficiary Account Name', o.bank.acName], ['Bank Name', o.bank.bank], ['Beneficiary Account Number', o.bank.acNo], ['Beneficiary IFSC Code', o.bank.ifsc]].forEach(([k, v]) => { T(L, y += 13, k, 9); T(L + 172, y, ':', 9); T(L + 190, y, v, 9, true); });
+  y += 40; T(L, y, 'For ' + nm, 9, true);
+  if (signed){
+    const bw = 250, bh = 50; c += `0.13 0.55 0.33 RG 1 w ${L} ${Y(y + 10 + bh)} ${bw} ${bh} re S\n`;
+    T(L + 10, y + 25, 'Digitally e-signed by ' + o.sign.by, 9, true, 'l', '0.09 0.45 0.26');
+    T(L + 10, y + 38, 'Date: ' + o.sign.on + ' IST', 8.5, false, 'l', '0.2 0.2 0.2');
+    T(L + 10, y + 50, 'OTP on registered ' + (o.sign.via || 'mobile') + (o.sign.ref ? '  |  Ref: ' + o.sign.ref : ''), 8.5, false, 'l', '0.2 0.2 0.2');
+    y += bh + 28;
+  } else y += 52;
+  T(L, y, 'AUTHORISED SIGNATORY', 9, true);
+  const foot = signed ? 'This invoice was digitally e-signed by the distributor on MyAlternates. Any change after signing needs a fresh e-sign.'
+    : o.state === 'upload' ? 'Copy of the invoice uploaded by the distributor' + (o.file ? ' (' + o.file + ')' : '') + '.' : 'Draft generated from the uploaded brokerage. It becomes final after the distributor e-signs it.';
+  T(297, 812, foot, 7.5, false, 'c', '0.45 0.45 0.45');
+  const objs = ['<< /Type /Catalog /Pages 2 0 R >>', '<< /Type /Pages /Kids [3 0 R] /Count 1 >>',
+    '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>',
+    '<< /Length ' + c.length + ' >>\nstream\n' + c + 'endstream', '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>', '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>'];
+  let out = '%PDF-1.4\n'; const offs = [];
+  objs.forEach((ob, i) => { offs.push(out.length); out += (i + 1) + ' 0 obj\n' + ob + '\nendobj\n'; });
+  const xr = out.length; out += 'xref\n0 ' + (objs.length + 1) + '\n0000000000 65535 f \n' + offs.map(n => String(n).padStart(10, '0') + ' 00000 n \n').join('') + 'trailer\n<< /Size ' + (objs.length + 1) + ' /Root 1 0 R /Info << /Title (' + pe('Tax Invoice ' + o.ref) + ') >> >>\nstartxref\n' + xr + '\n%%EOF';
+  return new Blob([out], { type: 'application/pdf' });
+}
+
+// ---------- invoice viewer: shows the invoice inside the page (browsers block PDF tabs opened from this demo) ----------
+function invHtml(o){
+  const tx = gstSplit(o.from.gstin, o.gst), total = Math.round(o.amt) + tx.gst, rs = n => 'Rs. ' + (Math.round(n) ? Math.round(n).toLocaleString('en-IN') : '00');
+  const wm = o.state === 'esign' ? `<div class="invv-wm es"><b>DIGITALLY E-SIGNED</b><span>Signed by ${esc(o.sign.by)} on ${esc(o.sign.on)}</span></div>` : o.state === 'draft' ? '<div class="invv-wm"><b>DRAFT - NOT SIGNED</b></div>' : '';
+  const sign = o.state === 'esign' ? `<div class="invv-sig"><b>Digitally e-signed by ${esc(o.sign.by)}</b><span>Date: ${esc(o.sign.on)} IST</span><span>OTP on registered ${esc(o.sign.via || 'mobile')}${o.sign.ref ? ' | Ref: ' + esc(o.sign.ref) : ''}</span></div>` : '<div style="height:44px"></div>';
+  const foot = o.state === 'esign' ? 'This invoice was digitally e-signed by the distributor on MyAlternates. Any change after signing needs a fresh e-sign.'
+    : o.state === 'upload' ? 'Copy of the invoice uploaded by the distributor' + (o.file ? ' (' + o.file + ')' : '') + '.' : 'Draft generated from the uploaded brokerage. It becomes final after the distributor e-signs it.';
+  return `<div class="invv-paper">${wm}<div class="invv-in">
+    <div class="invv-logo">MyAlternates</div><h2>${o.from.gstin ? 'TAX INVOICE' : 'INVOICE'}</h2>
+    <p>Ref. No: ${esc(o.ref)}<br>Date: ${esc(o.date)}</p>
+    <p>From,<br><b>${esc(o.from.name)} &nbsp;(Partner Code: ${esc(o.from.code)})</b><br>${o.from.addr.map(esc).join('<br>')}<br>
+      ${o.from.pan ? `<b class="invv-k">PAN No</b><b>: ${esc(o.from.pan)}</b><br>` : ''}<b class="invv-k">GST No</b><b>: ${esc(o.from.gstin || 'Not registered under GST')}</b></p>
+    <p>To,<br><b>${esc(INV_TO.name)}</b><br>${INV_TO.addr.map(esc).join('<br>')}<br><b>GSTIN NO: ${INV_TO.gstin}</b><br><b>Place of Supply : ${INV_TO.place}</b></p>
+    <table class="invv-t"><thead><tr><th>Particulars</th><th>SAC CODE</th><th>Amount</th></tr></thead><tbody>
+      <tr><td><b>COMMISSION PAYOUT FOR THE ${o.monthly ? 'MONTH' : 'PERIOD'} OF : ${esc(o.period)}</b></td><td class="c"><b>997153</b></td><td class="r"><b>${rs(o.amt)}</b></td></tr>
+      <tr><td>IGST @ 18%</td><td></td><td class="r">${rs(tx.igst)}</td></tr><tr><td>SGST @ 9%</td><td></td><td class="r">${rs(tx.sgst)}</td></tr><tr><td>CGST @ 9%</td><td></td><td class="r">${rs(tx.cgst)}</td></tr>
+      <tr><td><b>Total</b></td><td></td><td class="r"><b>Rs. ${total.toLocaleString('en-IN')}</b></td></tr></tbody></table>
+    <p class="invv-w">Amount Chargeable (in words) : ${inrWords(total)}${tx.gst ? '<br>Tax Amount (in words) : ' + inrWords(tx.gst) : ''}</p>
+    <p><b>Bank Details:-</b></p>
+    <div class="invv-bank"><span>Beneficiary Account Name</span><b>: ${esc(o.bank.acName)}</b><span>Bank Name</span><b>: ${esc(o.bank.bank)}</b><span>Beneficiary Account Number</span><b>: ${esc(o.bank.acNo)}</b><span>Beneficiary IFSC Code</span><b>: ${esc(o.bank.ifsc)}</b></div>
+    <p style="margin-top:26px"><b>For ${esc(o.from.name)}</b></p>${sign}<p><b>AUTHORISED SIGNATORY</b></p>
+    <div class="invv-foot">${foot}</div></div></div>`;
+}
+function invShow(o, dl){
+  invClose();
+  const st = o.state === 'esign' ? '<span class="invv-chip es">e-Signed</span>' : o.state === 'upload' ? '<span class="invv-chip">Uploaded by distributor</span>' : '<span class="invv-chip dr">Draft</span>';
+  const m = document.createElement('div'); m.id = 'invView'; m.className = 'invv'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true'); m.setAttribute('aria-label', 'Invoice ' + o.ref);
+  m.innerHTML = `<div class="invv-bar"><div class="invv-tt"><b>Invoice · ${esc(o.ref)}</b>${st}</div><div class="invv-act">${dl ? '<button type="button" class="invv-btn" id="invDl">Download PDF</button>' : ''}<button type="button" class="invv-btn x" onclick="invClose()" aria-label="Close invoice">Close ✕</button></div></div><div class="invv-body">${invHtml(o)}</div>`;
+  document.body.appendChild(m); document.body.style.overflow = 'hidden';
+  if (dl) m.querySelector('#invDl').onclick = dl;
+  m.addEventListener('keydown', e => { if (e.key === 'Escape') invClose(); });
+  m.querySelector('.invv-btn.x').focus();
+}
+function invClose(){ const m = document.getElementById('invView'); if (m){ m.remove(); document.body.style.overflow = ''; } }
+function brkInvData(b){
+  const draft = brkNeeds(b), per = invPeriod(b.pl);
+  return { ref: (!draft && b.inv) || BRK_DIST.code + '/' + per, date: invDate(draft ? '' : b.signed), period: per, monthly: b.type === 'm',
+    from: { name: BRK_DIST.name, code: BRK_DIST.code, addr: BRK_DIST.addr, pan: BRK_DIST.pan, gstin: BRK_DIST.gstin }, amt: b.gross, gst: BRK_DIST.gstin ? Math.round(b.gross * 0.18) : 0,
+    bank: { acName: BRK_DIST.name, bank: BRK_DIST.bankName, acNo: BRK_DIST.acNo, ifsc: BRK_DIST.ifsc }, state: draft ? 'draft' : b.method === 'upload' ? 'upload' : 'esign',
+    sign: { by: BRK_DIST.signer, on: String(b.signed || '').replace(',', ''), via: b.via, ref: b.ref || 'ESN' + b.id.replace(/\D/g, '') + '07' }, file: b.file };
 }
 function brkView(id){
-  const b = brkList().find(x => x.id === id), blob = fsPdf(brkPdfLines(b)), url = URL.createObjectURL(blob), w = window.open(url, '_blank');
-  if (!w) brkSaveBlob((b.inv || b.id).replace(/[\/\s]/g, '-') + '-Invoice.pdf', blob, 'Pop-up blocked · invoice downloaded instead');
-  setTimeout(() => URL.revokeObjectURL(url), 60000);
+  const b = brkList().find(x => x.id === id), o = brkInvData(b);
+  invShow(o, () => brkSaveBlob(o.ref.replace(/[\/\s]/g, '-') + '-Invoice.pdf', invPdf(o), 'Invoice PDF downloaded · ' + o.ref));
 }
 function brkPdf(id){
-  const b = brkList().find(x => x.id === id), lines = brkPdfLines(b);
-  brkSaveBlob(`${b.inv.replace(/\//g, '-')}-Signed-Invoice.pdf`, fsPdf(lines), 'Signed invoice downloaded · ' + b.inv);
+  const b = brkList().find(x => x.id === id);
+  brkSaveBlob(`${b.inv.replace(/\//g, '-')}-Signed-Invoice.pdf`, invPdf(brkInvData(b)), 'Signed invoice downloaded · ' + b.inv);
 }
 
 // ---------- invoice: e-sign with login OTP or upload own invoice (demo) ----------
@@ -2496,11 +2878,272 @@ function brkClose(){ document.getElementById('brkModal').hidden = true; }
 function brkResetDemo(){ brkSave({}); brkRefresh(); toast('Earnings demo reset'); }
 document.addEventListener('keydown', e => { if (e.key === 'Escape'){ const m = document.getElementById('brkModal'); if (m && !m.hidden) brkClose(); const im = document.getElementById('brkInvModal'); if (im && !im.hidden) brkInvClose(); } });
 
+// ---------- Explore: product-wise scheme discovery + full scheme page (sample data: real AMC names, illustrative scheme names and figures) ----------
+// row: [amc, scheme, sub, category, strategy, risk, r1, r3, r5, si, aum, inception, manager]
+const EX_DATA = {
+  pms: { name: 'Portfolio Management Services', blurb: 'A professionally managed portfolio of stocks held directly in your own demat account.', facts: [['Minimum', '₹50 Lakh'], ['Regulator', 'SEBI'], ['Fee', 'Fixed / Performance']], min: '₹50 Lakh', fee: '1.75% fixed or 1% + 15% above 10% hurdle', bench: 'Nifty 500 TRI', aumUnit: 'Cr', cur: '₹',
+    rows: [
+      ['ASK Investment Managers', 'Large Cap Leaders', '', 'Large Cap', 'Equity', 'mod', 18.4, 16.2, 17.9, 15.8, 2140, 'Mar 2016', 'Rohan Mehta'],
+      ['Buoyant Capital', 'Emerging Opportunities', '', 'Mid & Small Cap', 'Equity', 'high', 26.1, 22.8, 24.3, 21.6, 1185, 'Jul 2017', 'Ananya Rao'],
+      ['Motilal Oswal AMC', 'Multi-Cap Value', '', 'Multi Cap & Flexi Cap', 'Equity', 'mod', 15.7, 18.9, 19.6, 17.2, 3420, 'Jan 2014', 'Vikram Shah'],
+      ['Marcellus Investment Managers', 'Consumption Compounders', '', 'Thematic', 'Equity', 'high', 21.3, 17.4, null, 19.1, 640, 'Aug 2021', 'Neha Kapoor'],
+      ['Abakkus Asset Manager', 'Quality Compounders', '', 'Multi Cap & Flexi Cap', 'Equity', 'mod', 12.9, 15.6, 18.1, 16.4, 2870, 'Feb 2015', 'Arjun Iyer'],
+      ['Stallion Asset', 'Quant Momentum', '', 'Multi Cap & Flexi Cap', 'Equity', 'high', 31.2, null, null, 24.7, 210, 'Apr 2024', 'Karan Bhat'],
+      ['ICICI Prudential AMC', 'Fixed Income Plus', '', 'Debt', 'Debt', 'low', 8.6, 7.9, 7.4, 7.8, 960, 'Oct 2018', 'Meera Pillai'],
+      ['Bonanza Portfolio', 'Balanced Advantage', '', 'Hybrid', 'Hybrid', 'mod', 11.8, 12.4, 13.0, 12.1, 780, 'Jun 2019', 'Rohan Mehta'],
+      ['White Oak Capital', 'All-Weather Multi Asset', '', 'Multi Asset', 'Multiasset', 'mod', 13.5, 13.1, null, 12.6, 430, 'Sep 2022', 'Ananya Rao'],
+      ['Aequitas Investment', 'Special Situations', '', 'Mid & Small Cap', 'Equity', 'high', -4.2, 19.8, 21.5, 18.3, 520, 'Nov 2017', 'Neha Kapoor']] },
+  mf: { name: 'Mutual Funds', blurb: 'Diversified, daily-priced funds you can start with a small amount, by lumpsum or SIP.', facts: [['Minimum', '₹500 SIP'], ['Regulator', 'SEBI'], ['Liquidity', 'Open-ended']], min: '₹500 SIP / ₹1,000 lumpsum', fee: 'Expense ratio 0.45% – 0.85% (direct)', bench: 'Category index TRI', aumUnit: 'Cr', cur: '₹',
+    rows: [
+      ['Parag Parikh Mutual Fund', 'Flexi Cap Fund', '', 'Flexi Cap', 'Equity', 'high', 16.3, 17.1, 18.4, 15.9, 18450, 'Jan 2013', 'Neha Kapoor'],
+      ['SBI Mutual Fund', 'Bluechip Fund', '', 'Large Cap', 'Equity', 'mod', 13.4, 14.2, 15.0, 13.8, 26300, 'Jan 2013', 'Karan Bhat'],
+      ['Nippon India Mutual Fund', 'Small Cap Fund', '', 'Small Cap', 'Equity', 'high', 22.7, 24.9, 27.2, 22.4, 9870, 'Sep 2016', 'Ananya Rao'],
+      ['ICICI Prudential Mutual Fund', 'Balanced Advantage Fund', '', 'Hybrid', 'Hybrid', 'mod', 11.2, 12.6, 13.1, 11.9, 7420, 'Mar 2018', 'Meera Pillai'],
+      ['HDFC Mutual Fund', 'Short Duration Fund', '', 'Debt', 'Debt', 'low', 7.6, 6.9, 7.1, 7.3, 5130, 'Jan 2013', 'Vikram Shah'],
+      ['Motilal Oswal Mutual Fund', 'Midcap Fund', '', 'Mid Cap', 'Equity', 'high', 19.8, 21.4, 23.0, 19.6, 12640, 'Feb 2014', 'Arjun Iyer']] },
+  sif: { name: 'Specialised Investment Funds', blurb: 'SEBI’s newer category between mutual funds and PMS, with room for long-short and sector strategies.', facts: [['Minimum', '₹10 Lakh'], ['Regulator', 'SEBI'], ['Route', 'Mutual fund']], min: '₹10 Lakh', fee: 'Expense ratio up to 1.25%', bench: 'Nifty 50 Hybrid Composite', aumUnit: 'Cr', cur: '₹',
+    rows: [
+      ['SBI Mutual Fund (SIF)', 'Equity Long-Short', '', 'Equity Long-Short', 'Equity', 'high', 14.2, null, null, 13.6, 380, 'Apr 2025', 'Vikram Shah'],
+      ['quant Mutual Fund (SIF)', 'Sector Rotation', '', 'Sector Rotation', 'Equity', 'high', 17.9, null, null, 16.8, 265, 'May 2025', 'Rohan Mehta'],
+      ['Edelweiss Mutual Fund (SIF)', 'Hybrid Long-Short', '', 'Hybrid Long-Short', 'Hybrid', 'mod', 10.6, null, null, 10.1, 450, 'Apr 2025', 'Arjun Iyer'],
+      ['ICICI Prudential (SIF)', 'Debt Long-Short', '', 'Debt Long-Short', 'Debt', 'low', 8.1, null, null, 7.9, 190, 'Jun 2025', 'Ananya Rao'],
+      ['Tata Mutual Fund (SIF)', 'Active Asset Allocator', '', 'Active Asset Allocator', 'Hybrid', 'mod', 12.3, null, null, 11.7, 220, 'Jul 2025', 'Karan Bhat']] },
+  aif: { name: 'Alternative Investment Funds', blurb: 'Pooled funds for private equity, venture capital, private credit, real estate and long-short strategies.', facts: [['Minimum', '₹1 Crore'], ['Regulator', 'SEBI'], ['Structure', 'Close / open ended']], min: '₹1 Crore', fee: '2% management + 20% carry over 10% hurdle', bench: 'Nifty 500 TRI', aumUnit: 'Cr', cur: '₹', subs: ['Cat I', 'Cat II', 'Cat III'],
+    rows: [
+      ['Kotak Alternate Asset Managers', 'Climate Ventures Fund', 'Cat I', 'Venture Capital', 'Venture capital', 'high', 24.8, null, null, 22.1, 410, 'Jan 2024', 'Vikram Shah'],
+      ['Edelweiss Alternatives', 'Social Impact Fund', 'Cat I', 'Social Venture', 'Venture capital', 'mod', 9.4, 10.2, null, 9.8, 160, 'Aug 2021', 'Neha Kapoor'],
+      ['360 ONE Alternates', 'Growth Equity Fund', 'Cat II', 'Private Equity', 'Private equity', 'high', 19.6, 21.2, null, 20.4, 1560, 'Feb 2021', 'Meera Pillai'],
+      ['ICICI Prudential AIF', 'Performing Credit Fund', 'Cat II', 'Private Credit', 'Credit', 'mod', 13.1, 12.8, null, 12.9, 980, 'May 2020', 'Karan Bhat'],
+      ['Motilal Oswal Alternates', 'Real Estate Yield Fund', 'Cat II', 'Real Estate', 'Real estate', 'mod', 11.4, 10.9, null, 11.0, 1310, 'Nov 2019', 'Rohan Mehta'],
+      ['Abakkus Asset Manager', 'Long-Short Equity Fund', 'Cat III', 'Long-Short', 'Long-short', 'high', 17.2, 15.9, 16.4, 15.7, 720, 'Mar 2018', 'Ananya Rao'],
+      ['Varanium Capital', 'Absolute Return Fund', 'Cat III', 'Long Only Equity', 'Long only', 'high', 22.5, 19.4, 20.8, 18.9, 1890, 'Jun 2017', 'Arjun Iyer'],
+      ['Whitespace Alpha', 'Arbitrage Plus Fund', 'Cat III', 'Arbitrage', 'Long-short', 'low', 8.9, 8.2, null, 8.4, 540, 'Oct 2020', 'Vikram Shah']] },
+  gift: { name: 'GIFT IFSC', blurb: 'USD-denominated funds from GIFT City for global and India exposure, held in foreign currency.', facts: [['Minimum', 'USD 150,000'], ['Regulator', 'IFSCA'], ['Currency', 'USD']], min: 'USD 150,000', fee: '1.5% management + 15% carry over 8% hurdle', bench: 'MSCI India (USD)', aumUnit: 'USD Mn', cur: '$', subs: ['Cat I', 'Cat II', 'Cat III'], usd: true,
+    rows: [
+      ['360 ONE IFSC', 'India Venture Fund (USD)', 'Cat I', 'Venture Capital', 'Venture capital', 'high', 15.2, null, null, 13.8, 42, 'Feb 2024', 'Meera Pillai'],
+      ['Kotak IFSC', 'Private Credit Fund (USD)', 'Cat II', 'Private Credit', 'Credit', 'mod', 9.8, 9.1, null, 9.3, 118, 'Jul 2022', 'Karan Bhat'],
+      ['ICICI Prudential IFSC', 'USD Income Fund', 'Cat II', 'Fixed Income', 'Credit', 'low', 7.2, 6.4, null, 6.6, 96, 'Mar 2022', 'Neha Kapoor'],
+      ['Aequitas IFSC', 'India Opportunities Fund (USD)', 'Cat III', 'India Focused', 'Long only', 'high', 16.8, 14.3, null, 13.9, 224, 'Jan 2021', 'Arjun Iyer'],
+      ['Nippon India IFSC', 'Global Technology Fund', 'Cat III', 'Global Focused', 'Long only', 'high', 28.4, 19.7, null, 18.2, 86, 'Sep 2021', 'Ananya Rao'],
+      ['Motilal Oswal IFSC', 'Asia Balanced Fund', 'Cat III', 'Multi Asset', 'Long-short', 'mod', 11.6, 9.8, null, 9.5, 53, 'May 2022', 'Rohan Mehta']] }
+};
+const EX_ORDER = ['pms', 'mf', 'sif', 'aif', 'gift'];
+// Featured schemes per product (row indexes in EX_DATA); pinned to the top of the list when they match the filters
+const EX_FEATURED = { pms: [2, 0], mf: [0, 1], sif: [0], aif: [2, 5], gift: [3, 0] };
+const exFeat = (p, i) => (EX_FEATURED[p] || []).includes(i);
+// small product icons for the Explore tabs
+const EX_ICON = { pms: '<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>', mf: '<path d="M12 3v9h9"/><path d="M20.5 15A9 9 0 1 1 9 3.5"/>', sif: '<path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/><path d="M3 17.5l9 5 9-5"/>', aif: '<path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6"/><path d="M2.5 21h19"/>', gift: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>' };
+const EX_RISK = { low: 'Low risk', mod: 'Moderate risk', high: 'High risk' };
+const EX_SORT = [['r1', '1Y'], ['r3', '3Y'], ['r5', '5Y'], ['si', 'Since inception'], ['aum', 'AUM']];
+const EX_COL = { r1: 6, r3: 7, r5: 8, si: 9, aum: 10 };
+// 10Y annualised: only for schemes older than 10 years (sample value derived from the scheme's since-inception return)
+const exAge = r => { const [m, y] = r[11].split(' '); return 2026 - +y + (9 - EX_MON[m]) / 12; };
+const ex10 = r => { if (exAge(r) < 10) return null; let h = 0; for (const c of r[1]) h = (h * 31 + c.charCodeAt(0)) >>> 0; return +(r[9] + (h % 21 - 10) / 10).toFixed(2); };
+const exVal = (r, k) => k === 'r10' ? ex10(r) : r[EX_COL[k]];
+const EX_PAL = [['#FBF5E2', '#7A5F0E'], ['#EFF6FF', '#1E3A8A'], ['#ECFDF5', '#065F46'], ['#FDF2F8', '#9D174D'], ['#F5F3FF', '#5B21B6'], ['#FFF7ED', '#9A3412']];
+const exIni = amc => amc.split(' ').filter(w => /^[A-Z]/.test(w)).slice(0, 2).map(w => w[0]).join('');
+// AMC logos: uses the logo images already in this file (LOGO); houses without one get a clean name tile until an official logo is added
+const EX_AMC_IMG = { Motilal: 'motilal', Abakkus: 'abakkus', Aequitas: 'aequitas', SBI: 'sbi', Buoyant: 'buoyant', Stallion: 'stallion', Bonanza: 'bonanza', Varanium: 'varanium', Whitespace: 'whitespace' };
+const EX_GENERIC = /^(Mutual|Fund|AMC|Asset|Managers?|Management|Alternates?|Alternative|Investments?|Investment|Capital|Portfolio|IFSC|PMS|AIF|\(SIF\))$/;
+const exShort = amc => amc.split(' ').filter(w => !EX_GENERIC.test(w)).slice(0, 2).join(' ') || amc;
+const exMono = (amc, big) => { const img = LOGO[EX_AMC_IMG[amc.split(' ')[0]]]; return img ? `<span class="ex-mono img${big ? ' big' : ''}"><img src="${img}" alt="${esc(exShort(amc))} logo"></span>` : `<span class="ex-mono wm${big ? ' big' : ''}" role="img" aria-label="${esc(amc)}"><b>${esc(exShort(amc))}</b></span>`; };
+const exNum = v => v == null ? '<b class="na">NA</b>' : `<b class="${v < 0 ? 'neg' : ''}">${v < 0 ? '−' : ''}${Math.abs(v).toFixed(2)}%</b>`;
+const exP = v => v == null ? 'NA' : (v < 0 ? '−' : '') + Math.abs(v).toFixed(2) + '%';
+const exDef = () => ({ q: '', sort: 'r1', dir: 'desc', strat: 'All', cat: 'All', aum: 'All', risk: 'All' });
+const exAum = (P, a) => `${P.cur}${a.toLocaleString('en-IN')} ${P.usd ? 'Mn' : 'Cr'}`;
+function exState(){ return S.ex && S.ex.v === 2 ? S.ex : (S.ex = { v: 2, p: 'pms', sub: 'All', f: exDef() }); }
+function exRows(){
+  const ex = exState(), P = EX_DATA[ex.p], f = ex.f, q = f.q.trim().toLowerCase(), col = EX_COL[f.sort];
+  const lim = P.usd ? [50, 150] : [500, 2000];
+  const aumOk = a => f.aum === 'All' || (f.aum === 's' ? a < lim[0] : f.aum === 'm' ? a >= lim[0] && a <= lim[1] : a > lim[1]);
+  return P.rows.map((r, i) => ({ r, i })).filter(({ r }) => (ex.sub === 'All' || r[2] === ex.sub) && (f.strat === 'All' || r[4] === f.strat) && (f.cat === 'All' || r[3] === f.cat) && (f.risk === 'All' || r[5] === f.risk) && aumOk(r[10]) && (!q || (r[0] + ' ' + r[1] + ' ' + r[3] + ' ' + r[4]).toLowerCase().includes(q)))
+    .sort((a, b) => { const fa = exFeat(ex.p, a.i), fb = exFeat(ex.p, b.i); if (fa !== fb) return fa ? -1 : 1; const x = exVal(a.r, f.sort), y = exVal(b.r, f.sort); if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1; return f.dir === 'desc' ? y - x : x - y; });
+}
+function exRowHtml({ r, i }){
+  const ex = exState(), P = EX_DATA[ex.p], on = ex.f.sort;
+  const feat = exFeat(ex.p, i);
+  return `<article class="ex-row${feat ? ' feat' : ''}">${feat ? '<span class="ex-ribbon">Featured</span>' : ''}
+    ${exMono(r[0])}
+    <div class="ex-info"><div class="ex-amc">${esc(r[0])}</div><h3 class="ex-nm"><button type="button" class="ex-link" onclick="exOpen('${ex.p}',${i})">${esc(r[1])}</button></h3>
+      <div class="ex-tags">${r[2] ? `<span class="ex-tag g">${r[2]}</span>` : ''}<span class="ex-tag">${esc(r[3])}</span></div>
+      <div class="ex-sub"><span>Inception <b>${r[11]}</b></span><span>Strategy <b>${esc(r[4])}</b></span><span>AUM <b>${exAum(P, r[10])}</b></span></div></div>
+    <div class="ex-ret" aria-label="Returns${P.usd ? ' in USD' : ''}">${[['r1', '1Y'], ['r3', '3Y'], ['r5', '5Y'], ['si', 'Since inc.']].map(([k, l]) => { const v = exVal(r, k); return `<div class="ex-rt${on === k ? ' on' : ''}${v == null ? ' na' : v < 0 ? ' neg' : ''}"><span>${l}</span><b>${v == null ? 'NA' : `<i aria-hidden="true">${v < 0 ? '▼' : '▲'}</i>${Math.abs(v).toFixed(2)}%`}</b></div>`; }).join('')}</div>
+    <div class="ex-act"><button type="button" class="btn" onclick="exOpen('${ex.p}',${i})">View details</button></div>
+  </article>`;
+}
+function exListHtml(){
+  const rows = exRows();
+  return rows.length ? rows.map(exRowHtml).join('') : `<div class="ex-empty"><b>No schemes match these filters.</b><span>Try clearing a filter or searching for something else.</span><button type="button" class="btn ghost" onclick="exClear()">Clear filters</button></div>`;
+}
+V.explore = () => {
+  const ex = exState(), P = EX_DATA[ex.p], f = ex.f;
+  const scoped = P.rows.filter(r => ex.sub === 'All' || r[2] === ex.sub);
+  const strats = ['All', ...new Set(scoped.map(r => r[4]))], cats = [...new Set(scoped.map(r => r[3]))];
+  const seg = (k, opts) => `<div class="ex-seg" role="group">${opts.map(([v, l]) => `<button type="button" aria-pressed="${f[k] === v}" onclick="exSet('${k}','${v}')">${l}</button>`).join('')}</div>`;
+  const nAct = ['strat', 'cat', 'aum', 'risk'].filter(k => f[k] !== 'All').length + (f.q ? 1 : 0);
+  const aumOpts = P.usd ? [['All', 'All'], ['s', 'Under $50 Mn'], ['m', '$50 – 150 Mn'], ['l', 'Above $150 Mn']] : [['All', 'All'], ['s', 'Under ₹500 Cr'], ['m', '₹500 – 2,000 Cr'], ['l', 'Above ₹2,000 Cr']];
+  return `<div class="ex-wrap">
+  <div class="ex-tabs" role="tablist" aria-label="Products">${EX_ORDER.map(k => `<button type="button" role="tab" class="ex-tab" aria-selected="${ex.p === k}" onclick="exTab('${k}')"><span class="ex-ico" style="background:${PCOL[k][0]};color:${PCOL[k][1]}" aria-hidden="true"><svg viewBox="0 0 24 24">${EX_ICON[k]}</svg></span>${SHORT[k]}</button>`).join('')}</div>
+  <div class="ex-body">
+    <aside class="card ex-side" aria-label="Filters">
+      <label class="search">${svg('search', 20)}<input id="ex-q" type="search" placeholder="Search scheme or AMC" aria-label="Search schemes" value="${esc(f.q)}" oninput="exQ(this.value)"></label>
+      <div class="ex-fh"><b>Filters</b><button type="button" class="ex-clear" onclick="exClear()" ${nAct ? '' : 'disabled'}>Clear${nAct ? ' (' + nAct + ')' : ''}</button></div>
+      <div class="ex-f"><span>Sort by</span><select class="ex-sel" aria-label="Sort by" onchange="exSet('sort',this.value)">${EX_SORT.map(([v, l]) => `<option value="${v}" ${f.sort === v ? 'selected' : ''}>${v === 'aum' ? 'AUM' : l + ' return'}</option>`).join('')}</select>${seg('dir', [['desc', 'High to low'], ['asc', 'Low to high']])}</div>
+      <div class="ex-f"><span>Strategy</span>${seg('strat', strats.map(s => [s, s]))}</div>
+      <div class="ex-f"><span>Category</span><select class="ex-sel" aria-label="Category" onchange="exSet('cat',this.value)"><option value="All">All categories</option>${cats.map(c => `<option ${f.cat === c ? 'selected' : ''}>${esc(c)}</option>`).join('')}</select></div>
+      <div class="ex-f"><span>AUM</span><select class="ex-sel" aria-label="AUM" onchange="exSet('aum',this.value)">${aumOpts.map(([v, l]) => `<option value="${v}" ${f.aum === v ? 'selected' : ''}>${l}</option>`).join('')}</select></div>
+      <div class="ex-f"><span>Risk</span>${seg('risk', [['All', 'All'], ['low', 'Low'], ['mod', 'Moderate'], ['high', 'High']])}</div>
+    </aside>
+    <div class="ex-main">
+      <section class="ex-intro"><div><h2>${P.name}</h2><p>${P.blurb}</p></div></section>
+      ${P.subs ? `<div class="ex-subs" role="group" aria-label="Category">${['All', ...P.subs].map(s => `<button type="button" class="chip" aria-pressed="${ex.sub === s}" onclick="exSub('${s}')">${s === 'All' ? 'All categories' : (ex.p === 'gift' ? 'GIFT - AIF ' : 'AIF ') + '(' + s.toUpperCase() + ')'}</button>`).join('')}</div>` : ''}
+      ${P.usd ? '<div class="ex-note"><b>Note:</b> GIFT City products are regulated by IFSCA under a separate framework. Returns are shown in USD terms.</div>' : ''}
+      <div class="ex-meta-row"><span><b id="ex-count">${exRows().length}</b> of ${scoped.length} schemes</span><span class="ex-asof">${svg('cal', 16, 2)}As on <b>31 Oct 2026</b></span></div>
+      <div class="ex-list" id="ex-list">${exListHtml()}</div>
+      <p class="ex-disc">Sample data for preview: AMC names are used for illustration only; scheme names, returns and other figures are not the actual performance or details of any AMC's schemes. Investments in securities are subject to market risks; read all scheme documents carefully. Past performance does not indicate future returns.</p>
+    </div>
+  </div>
+  </div>`;
+};
+function exTab(k){ const ex = exState(); ex.p = k; ex.sub = 'All'; ex.f = exDef(); render(); }
+function exSub(s){ const ex = exState(); ex.sub = s; ex.f.strat = 'All'; ex.f.cat = 'All'; exRedraw(); }
+function exSet(k, v){ exState().f[k] = v; exRedraw(); }
+function exClear(){ const ex = exState(), keep = { sort: ex.f.sort, dir: ex.f.dir }; ex.f = Object.assign(exDef(), keep); exRedraw(); }
+function exRedraw(){ const y = window.scrollY, foc = document.activeElement && document.activeElement.id; root.innerHTML = shell('explore', V.explore()); window.scrollTo(0, y); if (foc === 'ex-q'){ const i = document.getElementById('ex-q'); i.focus(); i.setSelectionRange(i.value.length, i.value.length); } }
+function exQ(v){ exState().f.q = v; const l = document.getElementById('ex-list'); if (l) l.innerHTML = exListHtml(); const c = document.getElementById('ex-count'); if (c) c.textContent = exRows().length; const cl = document.querySelector('.ex-clear'); if (cl){ const n = ['strat', 'cat', 'aum', 'risk'].filter(k => exState().f[k] !== 'All').length + (v ? 1 : 0); cl.disabled = !n; cl.textContent = 'Clear' + (n ? ' (' + n + ')' : ''); } }
+function exFilter(){}
+function exOpen(p, i){ S.exSel = { p, i }; go('explore-scheme'); }
+
+// ---------- scheme details (full page) ----------
+const exRng = seed => { let h = 2166136261; for (const c of seed) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return () => { h ^= h << 13; h ^= h >>> 17; h ^= h << 5; return ((h >>> 0) % 10000) / 10000; }; };
+const EX_MON = { Jan: 0, Feb: 1, Mar: 2, Apr: 3, May: 4, Jun: 5, Jul: 6, Aug: 7, Sep: 8, Oct: 9, Nov: 10, Dec: 11 };
+const EX_STOCKS = ['HDFC Bank', 'ICICI Bank', 'Reliance Industries', 'Infosys', 'Bharti Airtel', 'Larsen & Toubro', 'Bajaj Finance', 'Persistent Systems', 'Dixon Technologies', 'Trent', 'Cholamandalam Investment', 'Polycab India', 'Max Healthcare', 'Kaynes Technology', 'Coforge', 'Sun Pharmaceutical', 'Titan Company', 'Tata Motors', 'Apar Industries', 'Bharat Electronics'];
+const EX_GLOBAL = ['Microsoft', 'NVIDIA', 'Alphabet', 'Taiwan Semiconductor', 'ASML Holding', 'Amazon', 'Broadcom', 'Meta Platforms'];
+const EX_DEBT = ['Govt. of India 7.18% 2033', 'NABARD AAA 2028', 'REC Ltd AAA 2029', 'Power Finance Corp AAA 2030', 'State Development Loan 2034', 'HDFC Bank CD 2026'];
+const EX_RE = ['Grade-A office, Bengaluru ORR', 'Logistics park, Chakan (Pune)', 'Warehousing portfolio, NCR', 'Residential project, Thane', 'Retail mall, Hyderabad'];
+const EX_PVT = ['Series B · Clean energy platform', 'Growth round · Specialty chemicals', 'Series C · Healthtech', 'Series A · Battery recycling', 'Buyout · Auto components', 'Series B · Agritech'];
+const EX_CREDIT = ['Senior secured NCD · Infra developer', 'Structured debt · NBFC', 'Mezzanine · Hospital chain', 'Senior debt · Renewable SPV', 'Promoter funding · Mid-cap listed co.'];
+const EX_SECT = { eq: ['Financial Services', 'Information Technology', 'Capital Goods', 'Consumer Discretionary', 'Healthcare', 'Automobile', 'FMCG', 'Chemicals'], gl: ['Semiconductors', 'Software', 'Internet', 'Hardware', 'Communication'], debt: ['Sovereign', 'PSU / AAA bonds', 'Bank CDs', 'State loans', 'Cash & equivalents'], re: ['Commercial office', 'Logistics', 'Residential', 'Retail', 'Cash'], pvt: ['Clean energy', 'Healthcare', 'Chemicals', 'Consumer tech', 'Industrials'], credit: ['Real estate', 'Infrastructure', 'NBFC', 'Healthcare', 'Renewables'] };
+function exKind(r){ const s = r[4]; if (r[3] === 'Global Focused') return 'gl'; if (s === 'Debt') return 'debt'; if (s === 'Credit') return 'credit'; if (s === 'Real estate') return 're'; if (s === 'Venture capital' || s === 'Private equity') return 'pvt'; return 'eq'; }
+function exDetail(p, i){
+  const P = EX_DATA[p], r = P.rows[i], rnd = exRng(p + r[1]), rd = (v, n = 2) => +v.toFixed(n);
+  const [mo, yr] = r[11].split(' '), ageM = (2026 - +yr) * 12 + (9 - EX_MON[mo]), ageY = ageM / 12;
+  const per = [['1M', ageM >= 1 ? rd(r[6] / 12 + (rnd() - .5) * 4) : null], ['3M', ageM >= 3 ? rd(r[6] / 4 + (rnd() - .5) * 5) : null], ['6M', ageM >= 6 ? rd(r[6] / 2 + (rnd() - .5) * 6) : null], ['1Y', r[6]], ['2Y', ageY >= 2 ? rd(r[7] != null ? (r[6] + r[7]) / 2 + (rnd() - .5) * 2 : r[9] + (rnd() - .5) * 2) : null], ['3Y', r[7]], ['5Y', r[8]], ['10Y', ex10(r)], ['S.I.', r[9]]];
+  const gap = () => 1.2 + rnd() * 4.2, bench = per.map(([k, v]) => [k, v == null ? null : rd(v - (v > 0 ? gap() : -gap() * .4))]);
+  const kind = exKind(r), pool = { eq: EX_STOCKS, gl: EX_GLOBAL, debt: EX_DEBT, re: EX_RE, pvt: EX_PVT, credit: EX_CREDIT }[kind];
+  const pick = (arr, n) => { const a = arr.slice(), out = []; while (out.length < n && a.length) out.push(a.splice(Math.floor(rnd() * a.length), 1)[0]); return out; };
+  const hw = [9.6, 8.1, 7.0, 6.2, 5.3].map(w => rd(w + (rnd() - .5) * 1.6, 1)), sw = [24, 18, 14, 11, 8].map(w => rd(w + (rnd() - .5) * 4, 1));
+  const holdings = pick(pool, 5).map((n, j) => [n, kind === 're' || kind === 'pvt' || kind === 'credit' ? rd(hw[j] * 1.9, 1) : hw[j]]);
+  const sectors = pick(EX_SECT[kind], 5).map((n, j) => [n, sw[j]]);
+  const isEq = kind === 'eq' || kind === 'gl', c = r[3];
+  const comp = isEq ? (c.includes('Large') ? [['Large Cap', 72], ['Mid Cap', 17], ['Small Cap', 6], ['Cash', 5]] : c.includes('Small') || c.includes('Mid') ? [['Large Cap', 12], ['Mid Cap', 44], ['Small Cap', 39], ['Cash', 5]] : [['Large Cap', 46], ['Mid Cap', 28], ['Small Cap', 21], ['Cash', 5]])
+    : kind === 'debt' || kind === 'credit' ? [['AAA / Sovereign', kind === 'debt' ? 78 : 22], ['AA', kind === 'debt' ? 14 : 41], ['A & below', kind === 'debt' ? 2 : 31], ['Cash', 6]] : [['Deployed', 74], ['Committed, undrawn', 18], ['Cash', 8]];
+  const cal = []; for (let y = Math.max(+yr + (EX_MON[mo] > 6 ? 1 : 0), 2021); y <= 2026; y++){ const v = rd(r[9] + (rnd() - .5) * (r[5] === 'low' ? 4 : 22)); cal.push([y === 2026 ? '2026 YTD' : String(y), y === 2026 ? rd(v * .8) : v, rd((y === 2026 ? v * .8 : v) - (1 + rnd() * 5) * (v > 0 ? 1 : -.5))]); }
+  const sd = rd({ low: 3.5, mod: 11, high: 16.5 }[r[5]] + rnd() * 4, 1), siB = bench[bench.length - 1][1];
+  const risk = [['Std. deviation', sd.toFixed(1) + '%'], ['Sharpe ratio', ((r[9] - 6.5) / sd).toFixed(2)], ['Sortino ratio', ((r[9] - 6.5) / (sd * .62)).toFixed(2)], ['Beta', (r[5] === 'low' ? .25 + rnd() * .2 : .75 + rnd() * .35).toFixed(2)], ['Alpha (S.I.)', exP(rd(r[9] - siB))], ['Max drawdown', '−' + (sd * 1.4 + rnd() * 6).toFixed(1) + '%']];
+  const chars = isEq ? [['Number of stocks', String(18 + Math.floor(rnd() * 16))], ['Top 5 stocks', holdings.reduce((a, h) => a + h[1], 0).toFixed(1) + '%'], ['Top 5 sectors', sectors.reduce((a, h) => a + h[1], 0).toFixed(1) + '%'], ['Avg. market cap', kind === 'gl' ? '$' + (180 + Math.floor(rnd() * 900)) + ' Bn' : '₹' + ((40 + Math.floor(rnd() * 260)) * 1000).toLocaleString('en-IN') + ' Cr'], ['Portfolio P/E', (24 + rnd() * 18).toFixed(1) + 'x'], ['Portfolio age', Math.floor(ageY) + ' yrs, ' + (ageM % 12) + ' months']]
+    : kind === 'debt' || kind === 'credit' ? [['Number of holdings', String(14 + Math.floor(rnd() * 20))], ['Yield to maturity', (kind === 'debt' ? 7.1 : 12.8 + rnd() * 3).toFixed(2) + '%'], ['Modified duration', (kind === 'debt' ? 2.4 + rnd() * 2 : 1.6 + rnd()).toFixed(2) + ' yrs'], ['Average maturity', (kind === 'debt' ? 3 + rnd() * 3 : 2.4 + rnd() * 2).toFixed(1) + ' yrs'], ['Top 5 holdings', holdings.reduce((a, h) => a + h[1], 0).toFixed(1) + '%'], ['Portfolio age', Math.floor(ageY) + ' yrs, ' + (ageM % 12) + ' months']]
+    : [['Number of investments', String(8 + Math.floor(rnd() * 14))], ['Capital called', (55 + Math.floor(rnd() * 40)) + '%'], ['Gross IRR (target)', (16 + rnd() * 8).toFixed(1) + '%'], ['Fund tenure', (6 + Math.floor(rnd() * 4)) + ' yrs + 2 extn.'], ['Top 5 holdings', holdings.reduce((a, h) => a + h[1], 0).toFixed(1) + '%'], ['Fund age', Math.floor(ageY) + ' yrs, ' + (ageM % 12) + ' months']];
+  const fees = { pms: [['Fixed fee', '2.00% p.a. of AUM'], ['Variable fee', '1.00% p.a. + 20% of profits above a 12% hurdle'], ['Exit load', '1st year 3% · 2nd year 2% · 3rd year 1%'], ['SIP / STP', 'SIP available · STP available']], mf: [['Expense ratio (direct)', (0.45 + rnd() * .5).toFixed(2) + '%'], ['Expense ratio (regular)', (1.2 + rnd() * .6).toFixed(2) + '%'], ['Exit load', '1% if redeemed within 1 year'], ['SIP', 'From ₹500 per month']], sif: [['Expense ratio', (0.9 + rnd() * .35).toFixed(2) + '%'], ['Exit load', '0.5% if redeemed within 6 months'], ['Redemption', 'Weekly (T+3)'], ['SIP', 'From ₹10,000 per month after the ₹10 L minimum']], aif: [['Management fee', '2.00% p.a. on committed capital'], ['Carry / performance fee', '20% above a 10% hurdle, with catch-up'], ['Set-up cost', 'Up to 1% one-time'], ['Lock-in / tenure', r[2] === 'Cat III' ? '1 year lock-in, open-ended' : '7 years + 2 years extension']], gift: [['Management fee', '1.50% p.a.'], ['Performance fee', '15% above an 8% USD hurdle'], ['Exit load', 'Nil after 12 months'], ['Investor eligibility', 'NRIs, global investors and LRS-eligible residents']] }[p];
+  const quals = ['CFA', 'CA', 'MBA (IIM Ahmedabad)', 'MBA (ISB)', 'CFA, FRM', 'MBA (XLRI)'], exp = 12 + Math.floor(rnd() * 14);
+  const mgr = { name: r[12], role: 'Fund Manager & CIO', qual: quals[Math.floor(rnd() * quals.length)], exp, bio: `${r[12]} has ${exp} years of experience across research and portfolio management, and has run this strategy since inception. Earlier roles include equity research at a large domestic brokerage and co-managing institutional mandates.` };
+  const approach = isEq ? `A ${c.toLowerCase()} portfolio of ${chars[0][1]} high-conviction businesses chosen bottom-up for earnings growth, balance-sheet strength and capable management. Position sizes are capped at 10% and sector weights at 30%; the portfolio is reviewed every quarter.`
+    : kind === 'debt' || kind === 'credit' ? `Invests in ${kind === 'debt' ? 'high-quality sovereign, PSU and AAA-rated' : 'secured, cash-flow-backed private'} debt with an emphasis on capital protection and steady income. Every issuer goes through in-house credit research, with tight concentration limits and active duration management.`
+    : `Backs ${kind === 're' ? 'income-producing real estate assets' : 'growth-stage private companies'} through a disciplined sourcing and diligence process, taking board representation where possible and planning exits through strategic sales, secondaries or IPOs.`;
+  const objective = `To generate long-term risk-adjusted returns ahead of the ${P.bench} over a full market cycle, while keeping drawdowns lower than the benchmark.`;
+  const amcKey = r[0].split(' ')[0], house = []; EX_ORDER.forEach(k => EX_DATA[k].rows.forEach((x, j) => { if (x[0].split(' ')[0] === amcKey) house.push([k, j, x]); }));
+  const totAum = house.reduce((a, [k, , x]) => a + (EX_DATA[k].usd ? x[10] * 8.8 : x[10]), 0);
+  return { P, r, p, i, per, bench, holdings, sectors, comp, cal, risk, chars, fees, mgr, approach, objective, ageM, kind, house, totAum, siB, rnd };
+}
+function exBars(d){
+  // every period is shown; a period the scheme is too young for gets an "NA" label instead of bars
+  const rows = d.per.map(([k, v], j) => [k, v, d.bench[j][1]]), vals = rows.filter(x => x[1] != null).flatMap(x => [x[1], x[2]]);
+  const neg = vals.some(v => v < 0), max = Math.max(1, ...vals.map(Math.abs)), span = max * (neg ? 1.25 : 1);
+  const W = 1160, H = 300, L = 16, T = 26, B = 34, bw = (W - L * 2) / rows.length, sc = (H - T - B) / span, zero = T + Math.max(0, ...vals) * sc;
+  const bar = (cx, v, cls) => { const h = Math.max(2, Math.abs(v) * sc), yy = v >= 0 ? zero - h : zero; return `<rect x="${cx.toFixed(1)}" y="${yy.toFixed(1)}" width="${(bw * .3).toFixed(1)}" height="${h.toFixed(1)}" rx="4" class="${cls}"/><text x="${(cx + bw * .15).toFixed(1)}" y="${(v >= 0 ? yy - 6 : yy + h + 14).toFixed(1)}" text-anchor="middle" class="bv">${(Math.abs(v) < .05 ? 0 : v).toFixed(1)}%</text>`; };
+  return `<svg class="ex-chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Returns vs benchmark by period"><line x1="${L}" x2="${W - L}" y1="${zero}" y2="${zero}" class="gl"/>${rows.map(([k, v, b], j) => { const cx = L + j * bw + bw / 2, x0 = L + j * bw + bw * .18; return (v == null ? `<text x="${cx.toFixed(1)}" y="${(zero - 12).toFixed(1)}" text-anchor="middle" class="na">NA</text>` : bar(x0, v, 'sb') + bar(x0 + bw * .33, b, 'bb')) + `<text x="${cx.toFixed(1)}" y="${H - 10}" text-anchor="middle" class="ax">${k}</text>`; }).join('')}</svg>`;
+}
+function exView(v){ S.exView = v; document.querySelectorAll('.exd-tog button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === v))); document.getElementById('exd-v-chart').hidden = v === 'table'; document.getElementById('exd-v-table').hidden = v !== 'table'; document.getElementById('exd-leg').hidden = v === 'table'; }
+V['explore-scheme'] = () => {
+  if (!S.exSel || !EX_DATA[S.exSel.p] || !EX_DATA[S.exSel.p].rows[S.exSel.i]){ setTimeout(() => go('explore'), 0); return ''; }
+  const d = exDetail(S.exSel.p, S.exSel.i), { P, r, p } = d, nm = esc(r[1]).replace(/'/g, '');
+  const COMP_C = ['#D4AF37', '#151B28', '#8A93A6', '#E9D9A6'];
+  let acc = 0; const cone = d.comp.map(([, v], j) => { const a = acc; acc += v; return `${COMP_C[j]} ${a}% ${acc}%`; }).join(',');
+  const listBars = (rows, unit) => { const mx = Math.max(...rows.map(x => x[1])); return `<div class="exd-hb">${rows.map(([n, v]) => `<div class="exd-hb-r"><div class="exd-hb-t"><span>${esc(n)}</span><b>${v.toFixed(1)}${unit}</b></div><div class="exd-hb-track"><i style="width:${(v / mx * 100).toFixed(1)}%"></i></div></div>`).join('')}</div>`; };
+  const tag = `${SHORT[p]}${r[2] ? ' · ' + r[2] : ''}`;
+  return `<div class="exd">
+  <section class="exd-hero">
+    <div class="exd-hero-top">
+      <div class="exd-id">${exMono(r[0], true)}<div><div class="exd-amc">${esc(r[0])}</div><h2>${esc(r[1])}</h2>
+        <div class="exd-tags">${exFeat(p, d.i) ? `<span class="exd-pill feat">${svg('arrowup', 14, 2.2)}Featured</span>` : ''}<span class="exd-pill gold">${tag}</span><span class="exd-pill">${esc(r[3])}</span></div></div></div>
+      <div class="exd-cta"><button type="button" class="btn exd-ghost" onclick="toast('Added ${nm} to your shortlist')">${svg('check', 18, 2)}Shortlist</button><button type="button" class="btn" onclick="toast('Thanks! Your relationship manager will call you about ${nm}.')">${svg('phone', 18, 2)}Talk to my RM</button></div>
+    </div>
+    <div class="exd-stats">
+      <div><span>Benchmark</span><b>${P.bench}</b></div>
+      <div><span>Inception</span><b>${r[11]}</b></div>
+      <div><span>Min. investment</span><b>${P.min}</b></div>
+      <div><span>AUM</span><b>${exAum(P, r[10])}</b></div>
+    </div>
+  </section>
+  <nav class="exd-nav" aria-label="Sections">${[['about', 'Strategy & manager'], ['perf', 'Performance'], ['port', 'Portfolio'], ['fees', 'Fees'], ['house', 'Fund house']].map(([k, l]) => `<button type="button" onclick="document.getElementById('exd-${k}').scrollIntoView({behavior:'smooth',block:'start'})">${l}</button>`).join('')}</nav>
+
+  <section class="exd-sec" id="exd-about"><h3 class="exd-h">Strategy &amp; fund manager</h3>
+    <div class="exd-grid2">
+      <div class="card exd-card"><h4>Investment approach</h4><p class="exd-p">${d.approach}</p><h4>Investment objective</h4><p class="exd-p">${d.objective}</p></div>
+      <div class="card exd-card"><h4>Fund manager</h4><div class="exd-mgr"><span class="exd-av">${d.mgr.name.split(' ').map(w => w[0]).join('')}</span><div><b>${esc(d.mgr.name)}</b><span>${d.mgr.role} · ${d.mgr.qual}</span><span>${d.mgr.exp} years of experience</span></div></div><p class="exd-p">${d.mgr.bio}</p></div>
+    </div>
+  </section>
+
+  <section class="exd-sec" id="exd-perf"><h3 class="exd-h">Performance</h3>
+    <div class="card exd-card">
+      <div class="exd-ch"><h4>Strategy vs benchmark</h4><div class="exd-ch-r"><div class="exd-leg" id="exd-leg"${S.exView === 'table' ? ' hidden' : ''}><span><i style="background:#D4AF37"></i>${esc(r[1])}</span><span><i style="background:var(--exd-navy)"></i>${P.bench}</span></div><div class="exd-tog" role="group" aria-label="View as"><button type="button" data-v="chart" aria-pressed="${S.exView !== 'table'}" onclick="exView('chart')">${svg('act', 16, 2)}Chart</button><button type="button" data-v="table" aria-pressed="${S.exView === 'table'}" onclick="exView('table')">${svg('xls', 16, 2)}Table</button></div></div></div>
+      <div id="exd-v-chart" class="exd-v"${S.exView === 'table' ? ' hidden' : ''}>${exBars(d)}</div>
+      <div id="exd-v-table" class="exd-v"${S.exView === 'table' ? '' : ' hidden'}><div class="tbl-wrap"><table class="exd-tbl"><thead><tr><th>Period</th><th class="r">Scheme</th><th class="r">Benchmark</th><th class="r">Difference</th></tr></thead><tbody>
+        ${d.per.map(([k, v], j) => { const b = d.bench[j][1], df = v == null ? null : +(v - b).toFixed(2); return `<tr><td>${k}</td><td class="r"><b class="${v < 0 ? 'neg' : ''}">${exP(v)}</b></td><td class="r">${exP(b)}</td><td class="r ${df == null ? '' : df >= 0 ? 'pos' : 'neg'}">${df == null ? 'NA' : (df >= 0 ? '+' : '−') + Math.abs(df).toFixed(2) + '%'}</td></tr>`; }).join('')}
+        </tbody></table></div></div>
+      <p class="exd-fine">Up to 1 year absolute; above 1 year annualised (CAGR).</p>
+    </div>
+    <div class="exd-grid2">
+      <div class="card exd-card"><div class="exd-ch"><h4>Calendar year returns</h4></div>
+        <div class="tbl-wrap"><table class="exd-tbl"><thead><tr><th>Year</th><th class="r">Scheme</th><th class="r">Benchmark</th></tr></thead><tbody>${d.cal.map(([y, v, b]) => `<tr><td>${y}</td><td class="r"><b class="${v < 0 ? 'neg' : ''}">${exP(v)}</b></td><td class="r">${exP(b)}</td></tr>`).join('')}</tbody></table></div></div>
+      <div class="card exd-card"><div class="exd-ch"><h4>Risk measures</h4><span class="exd-fine" style="margin:0">Since inception, monthly data</span></div>
+        <div class="exd-kv">${d.risk.map(([k, v]) => `<div><span>${k}</span><b>${v}</b></div>`).join('')}</div></div>
+    </div>
+  </section>
+
+  <section class="exd-sec" id="exd-port"><h3 class="exd-h">Portfolio</h3>
+    <div class="exd-grid2">
+      <div class="card exd-card"><div class="exd-ch"><h4>Top 5 holdings</h4><span class="exd-fine" style="margin:0">% of portfolio</span></div>${listBars(d.holdings, '%')}</div>
+      <div class="card exd-card"><div class="exd-ch"><h4>Top 5 ${d.kind === 'debt' || d.kind === 'credit' ? 'exposures' : 'sectors'}</h4><span class="exd-fine" style="margin:0">% of portfolio</span></div>${listBars(d.sectors, '%')}</div>
+      <div class="card exd-card"><div class="exd-ch"><h4>Portfolio characteristics</h4></div><div class="exd-rows">${d.chars.map(([k, v]) => `<div><span>${k}</span><b>${v}</b></div>`).join('')}</div></div>
+      <div class="card exd-card"><div class="exd-ch"><h4>Composition</h4></div>
+        <div class="exd-donut-wrap"><div class="exd-donut" style="background:conic-gradient(${cone})" role="img" aria-label="${d.comp.map(([k, v]) => k + ' ' + v + '%').join(', ')}"><div><b>${d.comp[0][1]}%</b><span>${d.comp[0][0]}</span></div></div>
+          <ul class="exd-legend">${d.comp.map(([k, v], j) => `<li><i style="background:${COMP_C[j]}"></i><span>${k}</span><b>${v}%</b></li>`).join('')}</ul></div></div>
+    </div>
+  </section>
+
+  <section class="exd-sec" id="exd-fees"><h3 class="exd-h">Fee structure &amp; exit load</h3>
+    <div class="card exd-card"><div class="exd-fees">${d.fees.map(([k, v]) => `<div><span>${k}</span><b>${v}</b></div>`).join('')}</div><p class="exd-fine">Fees shown are indicative for this sample scheme. Taxes extra as applicable.</p></div>
+  </section>
+
+  <section class="exd-sec" id="exd-house"><h3 class="exd-h">Fund house</h3>
+    <div class="card exd-card"><div class="exd-house">${exMono(r[0], true)}<div style="flex:1;min-width:0"><h4 style="margin:0">${esc(r[0])}</h4><p class="exd-p" style="margin-top:6px">${esc(r[0])} is an investment manager offering ${d.house.length} strateg${d.house.length === 1 ? 'y' : 'ies'} on MyAlternates across ${[...new Set(d.house.map(h => SHORT[h[0]]))].join(', ')}. The team follows a research-led process with an independent risk function.</p></div>
+      <div class="exd-house-st"><div><span>Strategies</span><b>${d.house.length}</b></div><div><span>AUM on platform</span><b>₹${Math.round(d.totAum).toLocaleString('en-IN')} Cr</b></div></div></div>
+      ${d.house.length > 1 ? `<h4>More funds from ${esc(r[0].split(' ').slice(0, 2).join(' '))}</h4><div class="exd-more">${d.house.filter(h => !(h[0] === p && h[1] === d.i)).slice(0, 4).map(([k, j, x]) => `<button type="button" class="exd-mf" onclick="exOpen('${k}',${j})"><span class="tile" style="background:${PCOL[k][0]};color:${PCOL[k][1]}">${k === 'gift' ? 'GIFT' : k.toUpperCase()}</span><span class="exd-mf-t"><b>${esc(x[1])}</b><small>${esc(x[3])} · 1Y ${exP(x[6])}</small></span>${svg('arrowright', 18, 2)}</button>`).join('')}</div>` : ''}
+    </div>
+  </section>
+
+  <section class="exd-band"><div><h3>Have questions about ${esc(r[1])}?</h3><p>Your relationship manager can walk you through the strategy, fees and paperwork.</p></div><button type="button" class="btn" onclick="toast('Thanks! Your relationship manager will call you about ${nm}.')">${svg('phone', 18, 2)}Talk to my RM</button></section>
+  <p class="ex-disc"><b>Disclaimer &amp; risk factors:</b> This is an illustrative sample. The AMC name is used for preview only; the scheme name, returns, holdings, fees and fund manager details are not real and do not represent any actual scheme of this AMC. Investments in securities are subject to market risks. Read all scheme-related documents carefully before investing. Past performance does not indicate future returns.</p>
+  </div>`;
+};
+
 // ---------- shell ----------
 const INV_NAV = [['home', 'Dashboard', 'grid'], ['pms', 'PMS', 'PMS'], ['mf', 'Mutual Funds', 'MF'], ['sif', 'SIF', 'SIF'], ['aif', 'AIF', 'AIF'], ['gift', 'GIFT IFSC', 'GIFT'], ['txns', 'Transactions', 'swap'], ['requests', 'Service Requests', 'req'], ['announcements', 'Alerts', 'bell'], ['profile', 'My Profile', 'user'], ['holdings', 'Preview products', 'act']];
+const EXPLORE_NAV = ['explore', 'Explore', 'search'];
 const DIST_NAV = [['d-home', 'Dashboard', 'grid'], ['d-investors', 'Investors', 'users'], ['d-earnings', 'Earnings', 'rupee'], ['d-activities', 'Activities', 'act'], ['d-requests', 'Service Requests', 'req']];
-const TITLES = { 'd-earnings': 'Earnings', 'd-birthdays': 'Birthday Alerts', home: 'Dashboard', pms: 'PMS Portfolio', 'pms-scheme': 'Scheme details', mf: 'Mutual Funds', 'mf-scheme': 'Scheme details', 'sif-scheme': 'Strategy details', sif: 'SIF Portfolio', aif: 'AIF Portfolio', 'aif-scheme': 'Scheme details', gift: 'GIFT IFSC Portfolio', 'gift-scheme': 'Scheme details', txns: 'Transactions', requests: 'Service Requests', holdings: 'Preview products', announcements: 'Alerts', profile: 'My Profile', family: 'Family · Combined', 'd-home': 'Dashboard Overview', 'd-investors': 'Investors', 'd-activities': 'Activities', 'd-requests': 'Service Requests' };
-const PARENT = { 'pms-scheme': ['pms', 'PMS Portfolio'], 'mf-scheme': ['mf', 'Mutual Funds'], 'sif-scheme': ['sif', 'SIF Portfolio'], 'aif-scheme': ['aif', 'AIF Portfolio'], 'gift-scheme': ['gift', 'GIFT IFSC Portfolio'] };
+const TITLES = { 'd-earnings': 'Earnings', 'd-birthdays': 'Birthday Alerts', home: 'Dashboard', pms: 'PMS Portfolio', 'pms-scheme': 'Scheme details', mf: 'Mutual Funds', 'mf-scheme': 'Scheme details', 'sif-scheme': 'Strategy details', sif: 'SIF Portfolio', aif: 'AIF Portfolio', 'aif-scheme': 'Scheme details', gift: 'GIFT IFSC Portfolio', 'gift-scheme': 'Scheme details', txns: 'Transactions', requests: 'Service Requests', holdings: 'Preview products', explore: 'Explore', 'explore-scheme': 'Scheme details', announcements: 'Alerts', profile: 'My Profile', family: 'Family · Combined', 'd-home': 'Dashboard Overview', 'd-investors': 'Investors', 'd-activities': 'Activities', 'd-requests': 'Service Requests' };
+const PARENT = { 'explore-scheme': ['explore', 'Explore'], 'pms-scheme': ['pms', 'PMS Portfolio'], 'mf-scheme': ['mf', 'Mutual Funds'], 'sif-scheme': ['sif', 'SIF Portfolio'], 'aif-scheme': ['aif', 'AIF Portfolio'], 'gift-scheme': ['gift', 'GIFT IFSC Portfolio'] };
 const PCOL = { pms: ['#FBF5E2', '#7A5F0E'], mf: ['#ECFDF5', '#065F46'], sif: ['#FDF2F8', '#9D174D'], aif: ['#EFF6FF', '#1E3A8A'], gift: ['#F5F3FF', '#5B21B6'] };
 function activeNav(r){ return PARENT[r] ? PARENT[r][0] : (r === 'family' ? 'home' : r); }
 function shell(r, body){
@@ -2508,7 +3151,7 @@ function shell(r, body){
   const nav = dist ? DIST_NAV : INV_NAV, act = activeNav(r);
   const navItem = ([k, label, ic]) => {
     const isP = PCOL[k], icon = isP ? `<span class="dot" style="background:${PCOL[k][0]};color:${PCOL[k][1]}">${ic}</span>` : `<span class="dot">${svg(ic, 18)}</span>`;
-    return `<a class="navitem" href="#${k}" ${k === act ? 'aria-current="page"' : ''}>${icon}${label}</a>`;
+    return `<a class="navitem" href="#${k}" title="${label}" ${k === act ? 'aria-current="page"' : ''}>${icon}<span class="nv-l">${label}</span></a>`;
   };
   const sideNav = dist ? nav.map(navItem).join('') : (singleMode() ? '' : '<div class="navlabel">Combined</div>' + navItem(nav[0])) + '<div class="navlabel">Product Wise Split</div>' + nav.slice(1, 6).filter(n => visHeld(n[0])).map(navItem).join('') + '<div class="navlabel">Activity</div>' + nav.slice(6).map(navItem).join('');
   const crumb = PARENT[r] ? `<div class="crumb"><a href="#${PARENT[r][0]}">${PARENT[r][1]}</a> / ${TITLES[r]}</div>` : `<div class="crumb">${dist ? (INTERNAL ? 'MyAlternates · Internal team' : 'Sthree Events &amp; Marketing · Distributor') : (S.viewingAs ? 'Viewing ' + esc(S.viewingAs) : (S.account === 'family' ? 'Sai Kumar · Family' : curMember().name + ' · ' + curMember().rel))}</div>`;
@@ -2517,7 +3160,7 @@ function shell(r, body){
   const themeBtn = `<button class="iconbtn" type="button" onclick="toggleTheme()" aria-label="Switch to ${getTheme() === 'dark' ? 'light' : 'dark'} mode" title="${getTheme() === 'dark' ? 'Light' : 'Dark'} mode">${svg(getTheme() === 'dark' ? 'sun' : 'moon', 20, 1.8)}</button>`;
   const profBtn = `<a class="iconbtn profbtn" href="#profile" aria-label="My profile" ${r === 'profile' ? 'aria-current="page"' : ''}>${svg('user', 20, 1.8)}</a>`;
   const right = dist
-    ? `<span class="cat hide-sm" style="letter-spacing:.6px">${INTERNAL ? 'INTERNAL TEAM' : 'DISTRIBUTOR'}</span><button class="iconbtn" type="button" aria-label="Notifications">${svg('bell', 20, 1.8)}</button>${themeBtn}<span class="avatar" style="width:42px;height:42px;font-size:14px">SE</span>`
+    ? `<button class="iconbtn" type="button" aria-label="Notifications">${svg('bell', 20, 1.8)}</button>${themeBtn}<span class="avatar" style="width:42px;height:42px;font-size:14px">SE</span>`
     : !hasFamily() ? `<div class="acct"><div class="acctbtn" style="cursor:default"><span class="avatar">SK</span><span class="acct-name"><small>Portfolio of</small>Sai Kumar · Self</span></div></div><a class="iconbtn bellbtn" href="#announcements" aria-label="Alerts, ${annCount()} need attention">${svg('bell', 20, 1.8)}${annCount() ? `<span class="bdot">${annCount()}</span>` : ''}</a>${themeBtn}${profBtn}`
     : `<div class="acct"><button class="acctbtn" type="button" id="acctBtn" aria-haspopup="true" aria-expanded="false"><span class="avatar">${S.account === 'family' ? svg('family', 16) : (S.viewingAs ? S.viewingAs.split(' ').map(w => w[0]).join('').slice(0, 2) : curMember().ini)}</span><span class="acct-name"><small>Viewing portfolio of</small>${esc(acctName)}</span><span class="acct-chev">${svg('down', 16, 2.4)}</span></button>
         <div class="menu" id="acctMenu" hidden><div class="mhead">View portfolio of</div>
@@ -2527,10 +3170,10 @@ function shell(r, body){
   const chips = dist ? '' : `<nav class="chiprow" aria-label="Products">${[['home', 'Dashboard'], ['pms', 'PMS'], ['mf', 'MF'], ['sif', 'SIF'], ['aif', 'AIF'], ['gift', 'GIFT IFSC'], ['holdings', 'Preview']].filter(([k]) => (!PCOL[k] || visHeld(k)) && !(k === 'home' && singleMode())).map(([k, l]) => `<a href="#${k}" ${k === act ? 'aria-current="page"' : ''}>${l}</a>`).join('')}</nav>`;
   const bottomItems = dist ? [['d-home', 'Dashboard', 'grid'], ['d-investors', 'Investors', 'users'], ['d-earnings', 'Earnings', 'rupee'], ['d-activities', 'Activities', 'act'], ['d-requests', 'Requests', 'req']] : [['home', 'Dashboard', 'grid'], ['txns', 'Transactions', 'swap'], ['requests', 'Requests', 'req'], ['signout', 'Sign out', 'out']];
   const banner = (S.viewingAs ? `<div class="banner">${svg('users', 18)}<span>Viewing <b>${esc(S.viewingAs)}</b>'s portfolio as distributor (sample data)</span><a href="#d-investors" data-exit-view>Back to investors</a></div>` : '');
-  return `<div class="app">
-    <aside class="side">${'<div class="brand">' + MYA_SVG + '</div>'}${sideNav}
-      <div class="foot"><div class="powered">Powered by <img src="${PMSB}" alt="PMS Bazaar"></div><button type="button" class="signout" data-signout>${svg('out', 18)}Sign out</button></div></aside>
-    <div class="main"><header class="top">${back}<div class="titles">${r === 'home' && !S.viewingAs ? `<div class="greet">Good morning</div><h1>${S.account !== 'family' && MEM_PRODUCTS[S.account] ? curMember().name + '’s portfolio' : 'Sai Kumar'}</h1>` : `<h1>${TITLES[r]}</h1>${crumb}`}</div>${right}</header>
+  return `<div class="app${S.sideOff ? ' side-off' : ''}">
+    <aside class="side" id="appSide">${'<div class="brand"><span class="brand-full">' + MYA_SVG + '</span><span class="brand-mini" aria-hidden="true"><small>my</small>αlt</span></div>'}${sideNav}
+      <div class="foot"><div class="powered">Powered by <img src="${PMSB}" alt="PMS Bazaar"></div><button type="button" class="signout" data-signout title="Sign out">${svg('out', 18)}Sign out</button></div></aside>
+    <div class="main"><header class="top"><button type="button" class="iconbtn sidetog" onclick="toggleSide()" aria-controls="appSide" aria-expanded="${!S.sideOff}" aria-label="${S.sideOff ? 'Show menu' : 'Hide menu'}">${svg('menu', 20, 2)}</button>${back}<div class="titles">${dist && r === 'd-home' ? '' : r === 'home' && !S.viewingAs ? `<div class="greet">Good morning</div><h1>${S.account !== 'family' && MEM_PRODUCTS[S.account] ? curMember().name + '’s portfolio' : 'Sai Kumar'}</h1>` : `<h1>${TITLES[r]}</h1>${crumb}`}</div>${right}</header>
       <main class="content">${banner}${chips}${body}</main></div>
     <nav class="bottom" aria-label="Main">${bottomItems.map(([k, l, ic]) => `<a href="#${k}" ${k === act ? 'aria-current="page"' : ''} ${k === 'signout' ? 'data-signout' : ''}>${svg(ic, 22)}${l}</a>`).join('')}</nav>
   </div>`;
@@ -2642,15 +3285,18 @@ function render(){
     if (singleMode() && (r === 'home' || r === 'family')){ r = ROUTE_OF[heldKeys()[0]]; location.replace('#' + r); }
     if (PCOL[r] && !visHeld(r)){ r = singleMode() ? ROUTE_OF[heldKeys()[0]] : 'home'; location.replace('#' + r); }
   }
+  if (r === 'explore' || r === 'explore-scheme'){ r = S.role === 'distributor' ? 'd-home' : 'home'; location.replace('#' + r); }
   if (S.role === 'distributor' && !S.viewingAs && INV_ROUTES.includes(r)) r = 'd-home';
   if (S.role && (r === 'login' || r === 'otp' || r === 'setmpin')) { r = S.role === 'distributor' ? 'd-home' : 'home'; location.replace('#' + r); }
   if (r === 'login'){ const useMpin = hasPin(S.loginRole) && !S.useOtp && !S.resetting; root.innerHTML = useMpin ? mpinView() : loginView(); if (useMpin) setTimeout(() => document.getElementById('pin-0')?.focus(), 50); }
   else if (r === 'setmpin'){ root.innerHTML = setMpinView(); setTimeout(() => document.getElementById('pin-0')?.focus(), 50); }
   else if (r === 'otp') { root.innerHTML = otpView(); setTimeout(() => document.getElementById('otp-0')?.focus(), 50); }
-  else { if (r !== 'd-earnings') brkSetUnlocked(false); root.innerHTML = shell(r, (V[r] || V.home)()); }
+  else { if (r !== 'd-earnings') brkSetUnlocked(false); root.innerHTML = shell(r, (V[r] || V.home)()); if (r === 'explore') exFilter(); }
   window.scrollTo(0, 0);
 }
 function toast(msg){ const t = document.getElementById('toast'); t.textContent = msg; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => { t.hidden = true; }, 3200); }
+function toggleSide(){ S.sideOff = !S.sideOff; try { localStorage.setItem('mya-side-off', S.sideOff ? '1' : '0'); } catch (e) {} const a = document.querySelector('.app'); if (a) a.classList.toggle('side-off', S.sideOff); const b = document.querySelector('.sidetog'); if (b){ b.setAttribute('aria-expanded', String(!S.sideOff)); b.setAttribute('aria-label', S.sideOff ? 'Show menu' : 'Hide menu'); } }
+try { S.sideOff = localStorage.getItem('mya-side-off') === '1'; } catch (e) {}
 function signOut(){ brkSetUnlocked(false); S.role = null; S.viewingAs = null; S.account = 'self'; S.useOtp = false; S.resetting = false; S.otpOk = null; location.replace('#login'); render(); }
 
 document.addEventListener('click', e => {
